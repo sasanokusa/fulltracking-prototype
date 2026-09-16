@@ -6,8 +6,8 @@ XIAO nRF52840・LSM6DSR・バッテリーを使うトラッカーの試作デー
 
 | 用途 | データ | 印刷対象 |
 |---|---|---|
-| 通常のケース | [V4.3 MAIN](hardware/tracker_case_v4_3_main/README.md) | 支柱を削除した蓋。既存のV4本体・仕切り板を使用。 |
-| 円形部の精度対策を試す派生案 | [V4.3F FORK](hardware/tracker_case_v4_3_fork_roundness/README.md) | 八角形の穴・位置決めを持つ専用本体と蓋。FORK同士をセットで使用。 |
+| 蓋 | [V4.3 MAIN](hardware/tracker_case_v4_3_main/README.md) | 支柱を削除した蓋。既存のV4本体・仕切り板を使用。 |
+| 円形部の精度対策を試す派生案蓋 | [V4.3F FORK](hardware/tracker_case_v4_3_fork_roundness/README.md) | 八角形の穴・位置決めを持つ専用本体と蓋。FORK同士をセットで使用。 |
 | 本体・仕切り板 | [ケースV4](hardware/tracker_case_v4/README.md) | MAINで使用する本体・仕切り板。 |
 | 中継基板 | [Tracker Bridge R2](hardware/tracker_bridge_r2/README.md) | KiCad設計、Gerber、基板の3Dプリント用ダミー。 |
 
