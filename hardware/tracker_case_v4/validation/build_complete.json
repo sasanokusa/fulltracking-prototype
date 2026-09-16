@@ -1,0 +1,24 @@
+{
+  "blender": "5.2.1 LTS",
+  "revision": "V4",
+  "connection": "Blender MCP / local background adapter",
+  "parts": [
+    "Case_body",
+    "Insulating_deck",
+    "Case_lid"
+  ],
+  "stl": [
+    "case_body_v4.stl",
+    "case_lid_v4_print_upside_down.stl",
+    "coupon_battery_40mm.stl",
+    "coupon_deck_lock_body.stl",
+    "coupon_deck_lock_plate.stl",
+    "coupon_lid_lock_body.stl",
+    "coupon_lid_lock_top_upside_down.stl",
+    "coupon_pcb_020.stl",
+    "coupon_pcb_rear_lock_v4.stl",
+    "coupon_pcb_tab_1p6.stl",
+    "coupon_switch_m2.stl",
+    "insulating_deck_v4.stl"
+  ]
+}

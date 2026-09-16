@@ -1,0 +1,15 @@
+{
+  "README.md": "4eba8848e09d4364c894da72bc8452e5fd53cdb9cbfd3aabe8c86c7105f5bd30",
+  "stl/TEST_ONLY_FORK_corner_body.stl": "78869849588465b84c0521ddc0555cfd9fa81b71e4be5ceb53a6bdc246e64da6",
+  "stl/TEST_ONLY_FORK_corner_lid.stl": "0bdd61f2a3778254cc10b1897009e286100b441af87fd1f6ff5e1836dbd3582e",
+  "stl/TEST_ONLY_v4_3_fork_roundness_latch_coupon.stl": "a556b0e1dbdfd450404f42ecc12a4de5cc3f4d7b436a5be89fedf34c52109ae5",
+  "stl/case_body_v4_3_FORK_roundness.stl": "a4db46671586138a5f387d057d5c16dc7c6e03e078fb84f25db767a100e3ed8c",
+  "stl/case_lid_v4_3_fork_roundness_print_face_down.stl": "fbf82189b9500006080060d80e01f586dd057a2da2d5c2c08860bfc827e2abd9",
+  "preview/01_assembled_v4_body.png": "35f92f6c0c930405d52274a7cb0bbc527c53e89c29906cfd69adf36f3bd8d973",
+  "preview/02_lid_underside.png": "e3cb82b2f2d5ebe04d79067823e43de2b9fd22d2e12f5d10018f27257a5f1231",
+  "preview/04_test_coupon.png": "f2c084a223dd6f20f79d288e5005be2e514af86e7cef84958a7a4501302dc8bc",
+  "preview/06_body_corner.png": "a71bb7f2f8b8c2f66b8d9f31fd4d12807ed5ae179a8da7f35ce2bc22abb53389",
+  "design/tracker_case_v4_3_fork_roundness_lid.blend": "7783475231f66bada1331c5ee4b493c2880871cad4dcd1c451f7a8ce8984fd99",
+  "design/parameters.json": "a39d528577537580bd43d7cfee62049ffd94eb9feb08c85b0471496e49ab73a8",
+  "validation/lid_validation_report.json": "952b2b253528ebdb6fe24c19187f2a9f0eac0b65df6372fca35ca4b34c6bc893"
+}

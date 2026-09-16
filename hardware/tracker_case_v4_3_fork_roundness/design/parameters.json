@@ -1,0 +1,62 @@
+{
+  "revision": "V4.3 FORK INTERNAL lid-only replacement",
+  "units": "mm",
+  "compatible_body": "Matched Case_body_FORK; print body and lid as a pair",
+  "variant": "FORK_ROUNDNESS",
+  "deck_hold_down_pillar": false,
+  "circle_geometry": "Octagonal functional holes and locators",
+  "locator_male_AF": 5.0,
+  "locator_socket_AF": 5.8,
+  "locator_flat_clearance": 0.4,
+  "through_hole_AF": 2.8,
+  "head_recess_AF": 4.8,
+  "nut_AF": 4.4,
+  "screw_head_seat_shift": 1.2,
+  "nut_pocket_depth": 3.15,
+  "body_required": "FORK body; do not mix with MAIN or original V4 body",
+  "roof_thickness": 2.0,
+  "closed_height": 19.5,
+  "rim_thickness": 1.4,
+  "screw_centres": [
+    [
+      -3.7,
+      -0.9
+    ],
+    [
+      46,
+      -0.9
+    ],
+    [
+      -3.7,
+      36.2
+    ],
+    [
+      46,
+      36.2
+    ]
+  ],
+  "screw_head_seat_z": 17.5,
+  "spring_thickness_xy": 1.6,
+  "spring_height_z": 3.2,
+  "spring_root_radius": 1.2,
+  "nominal_spring_load_span": 15.0,
+  "inner_spring_gap": 1.2,
+  "outer_spring_gap": 0.6,
+  "end_spring_gap": 0.8,
+  "fixed_outer_roof_edge_width": 1.2,
+  "latch_leg_thickness": 1.6,
+  "latch_leg_width": 2.4,
+  "latch_tip_flat_height": 0.6,
+  "nominal_window_overlap": 0.45,
+  "window_side_clearance": 0.3,
+  "window_top_clearance_at_inner_wall": 0.2,
+  "planned_inward_release_travel": 0.65,
+  "retention": "Internal planar flexures engage existing V4 side release windows; push inward to release",
+  "outer_envelope": "No external arms, guards or buttons. Original lid XY footprint retained.",
+  "suggested_nozzle_mm": 0.4,
+  "suggested_layer_mm": 0.2,
+  "reported_failed_print_layer_mm": 0.08,
+  "reported_failure": "Original V4 latch root cracked",
+  "unchanged_objects_verified": 120,
+  "scope": "Geometry and prescribed kinematics only; physical PETG fit and repeated release remain untested."
+}

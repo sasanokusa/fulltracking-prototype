@@ -1,0 +1,2 @@
+Code executed successfully: Info: Saved as "tracker_bridge_r2_dummy.blend"
+Saved 40 x 29 x 1.6 mm dummy board: nominal and FDM 1.3 mm hole variants.

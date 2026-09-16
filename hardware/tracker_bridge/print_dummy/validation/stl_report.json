@@ -1,0 +1,30 @@
+{
+  "tracker_bridge_r1_dummy_nominal.stl": {
+    "size_mm": [
+      40.0,
+      29.0,
+      1.6
+    ],
+    "watertight": true,
+    "single_body": true,
+    "correct_face_winding": true,
+    "holes": 27,
+    "max_hole_center_error_mm": 1.186855252659973e-06,
+    "component_hole_diameter_mm": 1.0,
+    "volume_mm3": 1510.947
+  },
+  "tracker_bridge_r1_dummy_fdm_holes_1p3.stl": {
+    "size_mm": [
+      40.0,
+      29.0,
+      1.6
+    ],
+    "watertight": true,
+    "single_body": true,
+    "correct_face_winding": true,
+    "holes": 26,
+    "max_hole_center_error_mm": 9.918212882098487e-07,
+    "component_hole_diameter_mm": 1.3,
+    "volume_mm3": 1488.552
+  }
+}

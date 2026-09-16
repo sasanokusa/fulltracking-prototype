@@ -1,0 +1,129 @@
+{
+  "revision": "V4 / PCB retention prototype",
+  "units": "mm",
+  "body_bounds": [
+    -1.85,
+    44.15,
+    -4.5,
+    38.5
+  ],
+  "body_height": 17.5,
+  "wall": 1.5,
+  "floor": 1.2,
+  "lid_thickness": 1.3,
+  "lid_fit_clearance_per_side": 0.3,
+  "pcb_thickness": 1.6,
+  "pcb_bottom": 8.8,
+  "pcb_side_clearance": 0.2,
+  "pcb_top_clearance": 0.15,
+  "solder_protrusion_max": 1.2,
+  "header_standoff": 2.5,
+  "deck_bottom": 6.3,
+  "deck_thickness": 0.8,
+  "deck_top_clearance": 0.2,
+  "battery_bounds": [
+    17.1,
+    42.1,
+    -2,
+    36,
+    1.5,
+    5.5
+  ],
+  "battery_pocket_bounds": [
+    16.6,
+    42.65,
+    -3,
+    37
+  ],
+  "battery_top_clearance": 0.8,
+  "strap_width_max": 25.0,
+  "strap_slot_width": 26.5,
+  "strap_slot_gap": 3.2,
+  "fastener": "M2 x 16 socket cap screw + M2 hex nut, four each",
+  "screw_clearance_diameter": 2.5,
+  "head_recess_diameter": 4.4,
+  "nut_pocket_across_flats": 4.4,
+  "switch": "C&K JS102011CQN (SPDT, use common and one throw)",
+  "switch_body_nominal": [
+    8.5,
+    3.5,
+    3.5
+  ],
+  "switch_body_bounds": [
+    2,
+    10.5,
+    33.2,
+    36.7,
+    11,
+    14.5
+  ],
+  "switch_clearance_per_side": 0.3,
+  "led_window_center": [
+    17,
+    2.3
+  ],
+  "led_window_size": 5.4,
+  "usb_opening_width": 14.0,
+  "usb_opening_bottom": 12.2,
+  "note": "PCB side/end clearance 0.20 mm, lift clearance 0.15 mm. Same 40 mm battery pocket and PCB coordinates as R3. Increased upper screw collars; main shell unchanged.",
+  "pcb_left_clearance": 0.2,
+  "imu_row_spacing_candidate": 10.16,
+  "deck_retention": "Two right insertion tabs plus two left outward-flexing snap hooks; lift clearance 0.20 mm",
+  "deck_latch_centres_y": [
+    10.75,
+    26.8
+  ],
+  "deck_latch_beam_thickness": 0.8,
+  "lid_retention": "Two inward-release tongues, screws for final clamp",
+  "lid_latch_beam_thickness": 0.8,
+  "lid_latch_projection_past_wall": 0.35,
+  "lid_latch_centres_y": [
+    23
+  ],
+  "lid_land_radial_clearance": 0.2,
+  "lid_land_bottom_clearance": 0.1,
+  "pcb_retention": "Two front fixed lips, two rear horizontal flexures; no lid required",
+  "pcb_rear_latch_beam_thickness": 0.8,
+  "pcb_rear_latch_overlap": 0.35,
+  "screw_upper_collar_radius": 3.95,
+  "screw_upper_socket_radius": 3.15,
+  "screw_upper_min_wall": 0.8,
+  "main_shell_mm": [
+    46,
+    43,
+    18.8
+  ],
+  "maximum_envelope_mm": [
+    58,
+    45.0,
+    18.8
+  ],
+  "debug_boolean": true,
+  "pcb_front_fixed_lips_x": [
+    [
+      7,
+      10.5
+    ],
+    [
+      28.5,
+      32
+    ]
+  ],
+  "pcb_rear_snap_noses_x": [
+    [
+      29.2,
+      31.2
+    ],
+    [
+      32.2,
+      34.2
+    ]
+  ],
+  "pcb_rear_latch_root_inner_y": 29.2,
+  "pcb_lock_lower_face_z": 10.55,
+  "pcb_lock_lead_top_z": 11.55,
+  "upper_collar_start_z": 11.98,
+  "upper_collar_full_z": 12.75,
+  "upper_collar_relief_in_lid_rim": 4.15,
+  "version_mark": "V4 engraved on all three main parts"
+}

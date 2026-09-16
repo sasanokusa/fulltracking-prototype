@@ -1,0 +1,75 @@
+{
+  "stl": {
+    "case_body.stl": {
+      "watertight": true,
+      "consistent_winding": true,
+      "connected_bodies": 1,
+      "volume_mm3": 8129.022,
+      "size_mm": [
+        58.0,
+        39.9,
+        17.5
+      ]
+    },
+    "case_lid_print_upside_down.stl": {
+      "watertight": true,
+      "consistent_winding": true,
+      "connected_bodies": 1,
+      "volume_mm3": 2904.635,
+      "size_mm": [
+        56.1,
+        39.9,
+        11.5
+      ]
+    },
+    "coupon_pcb_030.stl": {
+      "watertight": true,
+      "consistent_winding": true,
+      "connected_bodies": 1,
+      "volume_mm3": 1398.42,
+      "size_mm": [
+        43.6,
+        32.6,
+        2.8
+      ]
+    },
+    "coupon_switch_m2.stl": {
+      "watertight": true,
+      "consistent_winding": true,
+      "connected_bodies": 1,
+      "volume_mm3": 4347.468,
+      "size_mm": [
+        45.0,
+        21.0,
+        5.0
+      ]
+    },
+    "imu_support_spacer.stl": {
+      "watertight": true,
+      "consistent_winding": true,
+      "connected_bodies": 1,
+      "volume_mm3": 23.0,
+      "size_mm": [
+        2.0,
+        5.0,
+        2.3
+      ]
+    },
+    "insulating_deck.stl": {
+      "watertight": true,
+      "consistent_winding": true,
+      "connected_bodies": 1,
+      "volume_mm3": 1275.523,
+      "size_mm": [
+        43.05,
+        35.4,
+        4.2
+      ]
+    }
+  },
+  "interference_mm3": {},
+  "failures": [],
+  "assembly_pairs_considered": 401,
+  "boolean_intersections_checked": 255,
+  "scope": "Nominal rigid envelopes; excludes flexible wire routing, manufacturing variation, strength and RF performance."
+}

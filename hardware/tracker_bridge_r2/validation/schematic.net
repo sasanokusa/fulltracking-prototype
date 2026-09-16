@@ -1,0 +1,392 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>/Users/ryoike/Documents/fulltracking_prototype/hardware/tracker_bridge_r2/design/tracker_bridge_r2.kicad_sch</source>
+    <date>2026-09-14T00:26:20</date>
+    <tool>Eeschema 10.0.6</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>Tracker bridge - XIAO nRF52840 + Shironekoya LSM6DSR</title>
+        <company/>
+        <rev>R2</rev>
+        <date>2026-09-14</date>
+        <source>tracker_bridge_r2.kicad_sch</source>
+        <comment number="1" value="Passive carrier. MCU / IMU / charger are external assembled modules."/>
+        <comment number="2" value="PDF wiring preserved. IMU uses 7 + 5 pins. Row spacing 10.16 mm: verify physical fit before fabrication."/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="J1">
+      <value>IMU_main_1x07</value>
+      <footprint>TrackerBridge:J1_IMU_main_1x07</footprint>
+      <fields>
+        <field name="Footprint">TrackerBridge:J1_IMU_main_1x07</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TrackerBridge" part="IMU7" description=""/>
+      <property name="Sheetname" value="tracker_bridge_r2"/>
+      <property name="Sheetfile" value="tracker_bridge_r2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bc2c7c5c-4b45-5718-bbcb-c91b5f9238d0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="7"/>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J2">
+      <value>Battery_wire_1x02</value>
+      <footprint>TrackerBridge:J2_Battery_wire_1x02</footprint>
+      <fields>
+        <field name="Footprint">TrackerBridge:J2_Battery_wire_1x02</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TrackerBridge" part="Battery2" description=""/>
+      <property name="Sheetname" value="tracker_bridge_r2"/>
+      <property name="Sheetfile" value="tracker_bridge_r2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>420f1bc7-aa8a-53f1-b631-dd6468e614b8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J3">
+      <value>Switch_wire_1x02</value>
+      <footprint>TrackerBridge:J3_Switch_wire_1x02</footprint>
+      <fields>
+        <field name="Footprint">TrackerBridge:J3_Switch_wire_1x02</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TrackerBridge" part="Switch2" description=""/>
+      <property name="Sheetname" value="tracker_bridge_r2"/>
+      <property name="Sheetfile" value="tracker_bridge_r2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ca90e540-3dd0-53ba-8ca8-3fbcceeeced5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J4">
+      <value>IMU_aux_1x05</value>
+      <footprint>TrackerBridge:J4_IMU_aux_1x05</footprint>
+      <fields>
+        <field name="Footprint">TrackerBridge:J4_IMU_aux_1x05</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TrackerBridge" part="IMU5" description=""/>
+      <property name="Sheetname" value="tracker_bridge_r2"/>
+      <property name="Sheetfile" value="tracker_bridge_r2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4bbac114-75b1-51af-8e86-f0b5f3e18149</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP1">
+      <value>Wire_to_XIAO_BATplus</value>
+      <footprint>TrackerBridge:TP1_Wire_to_XIAO_BATplus</footprint>
+      <fields>
+        <field name="Footprint">TrackerBridge:TP1_Wire_to_XIAO_BATplus</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TrackerBridge" part="XIAO_BATplus" description=""/>
+      <property name="Sheetname" value="tracker_bridge_r2"/>
+      <property name="Sheetfile" value="tracker_bridge_r2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>462b8dc1-3c67-5d78-878f-51ea8969819d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP2">
+      <value>IMU_INT1_test</value>
+      <footprint>TrackerBridge:TP2_IMU_INT1_test</footprint>
+      <fields>
+        <field name="Footprint">TrackerBridge:TP2_IMU_INT1_test</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TrackerBridge" part="IMU_INT1" description=""/>
+      <property name="Sheetname" value="tracker_bridge_r2"/>
+      <property name="Sheetfile" value="tracker_bridge_r2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1a66a353-06ff-5229-ab6c-8e21e57e9a52</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U1">
+      <value>XIAO_nRF52840_headers</value>
+      <footprint>TrackerBridge:U1_XIAO_nRF52840_headers</footprint>
+      <fields>
+        <field name="Footprint">TrackerBridge:U1_XIAO_nRF52840_headers</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TrackerBridge" part="XiaoHeaders" description=""/>
+      <property name="Sheetname" value="tracker_bridge_r2"/>
+      <property name="Sheetfile" value="tracker_bridge_r2.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3b9a90a2-ecff-5091-a0dc-ee0199cb971f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="14"/>
+            <pin num="13"/>
+            <pin num="12"/>
+            <pin num="11"/>
+            <pin num="10"/>
+            <pin num="9"/>
+            <pin num="8"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="TrackerBridge" part="Battery2">
+      <fields>
+        <field name="Reference">J2</field>
+        <field name="Value">Battery_wire_1x02</field>
+        <field name="Footprint">TrackerBridge:J2_Battery_wire_1x02</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="LiPo_+" type="passive"/>
+        <pin num="2" name="LiPo_-" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TrackerBridge" part="IMU5">
+      <fields>
+        <field name="Reference">J4</field>
+        <field name="Value">IMU_aux_1x05</field>
+        <field name="Footprint">TrackerBridge:J4_IMU_aux_1x05</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="OCS" type="passive"/>
+        <pin num="2" name="INT2" type="passive"/>
+        <pin num="3" name="INT1" type="passive"/>
+        <pin num="4" name="SCX" type="passive"/>
+        <pin num="5" name="SDX" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TrackerBridge" part="IMU7">
+      <fields>
+        <field name="Reference">J1</field>
+        <field name="Value">IMU_main_1x07</field>
+        <field name="Footprint">TrackerBridge:J1_IMU_main_1x07</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="3V3" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="SCL_/_SPC" type="passive"/>
+        <pin num="4" name="SDA_/_SDI" type="passive"/>
+        <pin num="5" name="CS" type="passive"/>
+        <pin num="6" name="SDO" type="passive"/>
+        <pin num="7" name="OSDO" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TrackerBridge" part="IMU_INT1">
+      <fields>
+        <field name="Reference">TP2</field>
+        <field name="Value">IMU_INT1_test</field>
+        <field name="Footprint">TrackerBridge:TP2_IMU_INT1_test</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="INT1" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TrackerBridge" part="Switch2">
+      <fields>
+        <field name="Reference">J3</field>
+        <field name="Value">Switch_wire_1x02</field>
+        <field name="Footprint">TrackerBridge:J3_Switch_wire_1x02</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="BAT_-" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TrackerBridge" part="XIAO_BATplus">
+      <fields>
+        <field name="Reference">TP1</field>
+        <field name="Value">Wire_to_XIAO_BATplus</field>
+        <field name="Footprint">TrackerBridge:TP1_Wire_to_XIAO_BATplus</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="BAT+" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TrackerBridge" part="XiaoHeaders">
+      <fields>
+        <field name="Reference">U1</field>
+        <field name="Value">XIAO_nRF52840_headers</field>
+        <field name="Footprint">TrackerBridge:U1_XIAO_nRF52840_headers</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="D0" type="passive"/>
+        <pin num="2" name="D1" type="passive"/>
+        <pin num="3" name="D2" type="passive"/>
+        <pin num="4" name="D3" type="passive"/>
+        <pin num="5" name="D4" type="passive"/>
+        <pin num="6" name="D5" type="passive"/>
+        <pin num="7" name="D6" type="passive"/>
+        <pin num="8" name="D7_/_CS" type="passive"/>
+        <pin num="9" name="D8_/_SCK" type="passive"/>
+        <pin num="10" name="D9_/_MISO" type="passive"/>
+        <pin num="11" name="D10_/_MOSI" type="passive"/>
+        <pin num="12" name="3V3" type="passive"/>
+        <pin num="13" name="GND" type="passive"/>
+        <pin num="14" name="VBUS" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="TrackerBridge">
+      <uri>${KIPRJMOD}/TrackerBridge.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/+3V3" class="Default">
+      <node ref="J1" pin="1" pinfunction="3V3_1" pintype="passive"/>
+      <node ref="U1" pin="12" pinfunction="3V3_12" pintype="passive"/>
+    </net>
+    <net code="2" name="/BAT_MINUS" class="Default">
+      <node ref="J2" pin="2" pinfunction="LiPo_-_2" pintype="passive"/>
+      <node ref="J3" pin="1" pinfunction="BAT_-_1" pintype="passive"/>
+    </net>
+    <net code="3" name="/BAT_PLUS" class="Default">
+      <node ref="J2" pin="1" pinfunction="LiPo_+_1" pintype="passive"/>
+      <node ref="TP1" pin="1" pinfunction="BAT+_1" pintype="passive"/>
+    </net>
+    <net code="4" name="/GND" class="Default">
+      <node ref="J1" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="J3" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="U1" pin="13" pinfunction="GND_13" pintype="passive"/>
+    </net>
+    <net code="5" name="/IMU_INT1" class="Default">
+      <node ref="J4" pin="3" pinfunction="INT1_3" pintype="passive"/>
+      <node ref="TP2" pin="1" pinfunction="INT1_1" pintype="passive"/>
+      <node ref="U1" pin="2" pinfunction="D1_2" pintype="passive"/>
+    </net>
+    <net code="6" name="/SPI_CS" class="Default">
+      <node ref="J1" pin="5" pinfunction="CS_5" pintype="passive"/>
+      <node ref="U1" pin="8" pinfunction="D7_/_CS_8" pintype="passive"/>
+    </net>
+    <net code="7" name="/SPI_MISO" class="Default">
+      <node ref="J1" pin="6" pinfunction="SDO_6" pintype="passive"/>
+      <node ref="U1" pin="10" pinfunction="D9_/_MISO_10" pintype="passive"/>
+    </net>
+    <net code="8" name="/SPI_MOSI" class="Default">
+      <node ref="J1" pin="4" pinfunction="SDA_/_SDI_4" pintype="passive"/>
+      <node ref="U1" pin="11" pinfunction="D10_/_MOSI_11" pintype="passive"/>
+    </net>
+    <net code="9" name="/SPI_SCK" class="Default">
+      <node ref="J1" pin="3" pinfunction="SCL_/_SPC_3" pintype="passive"/>
+      <node ref="U1" pin="9" pinfunction="D8_/_SCK_9" pintype="passive"/>
+    </net>
+    <net code="10" name="unconnected-(J1-OSDO-Pad7)" class="Default">
+      <node ref="J1" pin="7" pinfunction="OSDO_7" pintype="passive+no_connect"/>
+    </net>
+    <net code="11" name="unconnected-(J4-INT2-Pad2)" class="Default">
+      <node ref="J4" pin="2" pinfunction="INT2_2" pintype="passive+no_connect"/>
+    </net>
+    <net code="12" name="unconnected-(J4-OCS-Pad1)" class="Default">
+      <node ref="J4" pin="1" pinfunction="OCS_1" pintype="passive+no_connect"/>
+    </net>
+    <net code="13" name="unconnected-(J4-SCX-Pad4)" class="Default">
+      <node ref="J4" pin="4" pinfunction="SCX_4" pintype="passive+no_connect"/>
+    </net>
+    <net code="14" name="unconnected-(J4-SDX-Pad5)" class="Default">
+      <node ref="J4" pin="5" pinfunction="SDX_5" pintype="passive+no_connect"/>
+    </net>
+    <net code="15" name="unconnected-(U1-D0-Pad1)" class="Default">
+      <node ref="U1" pin="1" pinfunction="D0_1" pintype="passive+no_connect"/>
+    </net>
+    <net code="16" name="unconnected-(U1-D2-Pad3)" class="Default">
+      <node ref="U1" pin="3" pinfunction="D2_3" pintype="passive+no_connect"/>
+    </net>
+    <net code="17" name="unconnected-(U1-D3-Pad4)" class="Default">
+      <node ref="U1" pin="4" pinfunction="D3_4" pintype="passive+no_connect"/>
+    </net>
+    <net code="18" name="unconnected-(U1-D4-Pad5)" class="Default">
+      <node ref="U1" pin="5" pinfunction="D4_5" pintype="passive+no_connect"/>
+    </net>
+    <net code="19" name="unconnected-(U1-D5-Pad6)" class="Default">
+      <node ref="U1" pin="6" pinfunction="D5_6" pintype="passive+no_connect"/>
+    </net>
+    <net code="20" name="unconnected-(U1-D6-Pad7)" class="Default">
+      <node ref="U1" pin="7" pinfunction="D6_7" pintype="passive+no_connect"/>
+    </net>
+    <net code="21" name="unconnected-(U1-VBUS-Pad14)" class="Default">
+      <node ref="U1" pin="14" pinfunction="VBUS_14" pintype="passive+no_connect"/>
+    </net>
+  </nets>
+</export>

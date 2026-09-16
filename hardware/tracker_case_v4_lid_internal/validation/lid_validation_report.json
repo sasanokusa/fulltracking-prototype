@@ -1,0 +1,113 @@
+{
+  "failures": [],
+  "stl": {
+    "TEST_ONLY_v4_2_internal_latch_coupon.stl": {
+      "watertight": true,
+      "consistent_winding": true,
+      "connected_solids": 1,
+      "size_mm": [
+        6.35,
+        23.7,
+        6.85
+      ],
+      "volume_mm3": 291.012
+    },
+    "case_lid_v4_2_internal_print_face_down.stl": {
+      "watertight": true,
+      "consistent_winding": true,
+      "connected_solids": 1,
+      "size_mm": [
+        57.6,
+        45.0,
+        12.2
+      ],
+      "volume_mm3": 4477.792
+    }
+  },
+  "collisions_mm3": {},
+  "release": {
+    "unreleased_lift_contacts_mm3": {
+      "0.15": [
+        0.0,
+        0.0
+      ],
+      "0.25": [
+        0.003,
+        0.003
+      ],
+      "0.35": [
+        0.027,
+        0.026999
+      ],
+      "0.5": [
+        0.107999,
+        0.107998
+      ]
+    },
+    "inward_latch_travel_mm": 0.65,
+    "lift_range_mm": [
+      0,
+      7
+    ],
+    "lift_step_mm": 0.25,
+    "path_collisions": [],
+    "inner_roof_stop_contacts_mm3": {
+      "0.65": [
+        0.0,
+        0.0
+      ],
+      "1.05": [
+        0.111765,
+        0.111765
+      ]
+    },
+    "method": "Prescribed small-deflection cantilever envelope; not structural FEA or force measurement."
+  },
+  "layer_sections": {
+    "TEST_ONLY_v4_2_internal_latch_coupon.stl @ 0.08 mm": {
+      "layers_sampled": 86,
+      "floating_islands": [],
+      "overhang_sections_beyond_45deg": [],
+      "overhangs_outside_m2_recess_shoulder": []
+    },
+    "TEST_ONLY_v4_2_internal_latch_coupon.stl @ 0.2 mm": {
+      "layers_sampled": 34,
+      "floating_islands": [],
+      "overhang_sections_beyond_45deg": [],
+      "overhangs_outside_m2_recess_shoulder": []
+    },
+    "case_lid_v4_2_internal_print_face_down.stl @ 0.08 mm": {
+      "layers_sampled": 152,
+      "floating_islands": [],
+      "overhang_sections_beyond_45deg": [
+        {
+          "z": 3.24,
+          "area": 35.14324
+        }
+      ],
+      "overhangs_outside_m2_recess_shoulder": []
+    },
+    "case_lid_v4_2_internal_print_face_down.stl @ 0.2 mm": {
+      "layers_sampled": 61,
+      "floating_islands": [],
+      "overhang_sections_beyond_45deg": [
+        {
+          "z": 3.3,
+          "area": 29.02638
+        }
+      ],
+      "overhangs_outside_m2_recess_shoulder": []
+    }
+  },
+  "original_files_unchanged": true,
+  "unchanged_mesh_count": 120,
+  "nominal_pairs_checked": 119,
+  "xy_area_outside_original_lid_mm2": 2.0432930511460334e-07,
+  "locator_symmetric_difference_mm3": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "scope": "Nominal geometry and layer sections only. No slicer toolpaths, extrusion quality, anisotropic material model, fatigue or physical fit testing."
+}

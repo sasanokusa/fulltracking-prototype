@@ -1,0 +1,47 @@
+{
+  "clearance_probes": {
+    "X-0.19": 0.0,
+    "X+0.19": 0.0,
+    "X-0.25": 0.319995,
+    "X+0.25": 0.799988,
+    "Y-0.19": 0.0,
+    "Y+0.19": 0.0,
+    "Y-0.25": 0.56,
+    "Y+0.25": 1.087983,
+    "Z+0.14": 0.0,
+    "Z+0.20": 0.227497
+  },
+  "insertion_path": {
+    "8": {
+      "contact_volume_mm3": 0.0,
+      "outside_snap_noses_mm3": 0
+    },
+    "6": {
+      "contact_volume_mm3": 0.0,
+      "outside_snap_noses_mm3": 0
+    },
+    "4": {
+      "contact_volume_mm3": 0.467237,
+      "outside_snap_noses_mm3": 0.0
+    },
+    "2": {
+      "contact_volume_mm3": 0.937196,
+      "outside_snap_noses_mm3": 0.0
+    },
+    "1": {
+      "contact_volume_mm3": 0.592872,
+      "outside_snap_noses_mm3": 0.0
+    },
+    "0.5": {
+      "contact_volume_mm3": 0.176091,
+      "outside_snap_noses_mm3": 0.0
+    },
+    "0": {
+      "contact_volume_mm3": 0.0,
+      "outside_snap_noses_mm3": 0
+    }
+  },
+  "failures": [],
+  "coupon_intersection_mm3": 0.0,
+  "scope": "Rigid geometry only. At insertion angles the rear noses must flex. Forces, strain, fatigue and physical print fit are not validated."
+}

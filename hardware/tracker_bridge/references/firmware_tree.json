@@ -1,0 +1,2308 @@
+{
+  "sha": "cbfff16ebed1659d4c0e9f361ded0030fb66855a",
+  "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/trees/cbfff16ebed1659d4c0e9f361ded0030fb66855a",
+  "tree": [
+    {
+      "path": ".github",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b822e14ed169d21fa3766999b6ccbf0298fc94d5",
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/trees/b822e14ed169d21fa3766999b6ccbf0298fc94d5"
+    },
+    {
+      "path": ".github/workflows",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "068b019458b9d41187fd44a598470be600182377",
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/trees/068b019458b9d41187fd44a598470be600182377"
+    },
+    {
+      "path": ".github/workflows/workflow.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a36b84820f4e24c265ab77c1249fe0a220312154",
+      "size": 12932,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/a36b84820f4e24c265ab77c1249fe0a220312154"
+    },
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8c209320e56ffbeb88a288970ef9337f885eef88",
+      "size": 55,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/8c209320e56ffbeb88a288970ef9337f885eef88"
+    },
+    {
+      "path": ".vscode",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b3af7171ff18b6b4a127f0bc5a59e6f851f604b2",
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/trees/b3af7171ff18b6b4a127f0bc5a59e6f851f604b2"
+    },
+    {
+      "path": ".vscode/extensions.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "46cfaf1479f3fbbddcfb03cf0b695786a9697e66",
+      "size": 136,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/46cfaf1479f3fbbddcfb03cf0b695786a9697e66"
+    },
+    {
+      "path": ".vscode/settings.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dd726550d5e9d1d89bc71c48d1be02097819a38d",
+      "size": 56,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/dd726550d5e9d1d89bc71c48d1be02097819a38d"
+    },
+    {
+      "path": "CMakeLists.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "134676534ed5b83bee2461afb61b67616e025861",
+      "size": 1813,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/134676534ed5b83bee2461afb61b67616e025861"
+    },
+    {
+      "path": "Kconfig",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5e0b4238c41fea52f22d0903b06416d708bcbd55",
+      "size": 8382,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/5e0b4238c41fea52f22d0903b06416d708bcbd55"
+    },
+    {
+      "path": "LICENSE-APACHE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6b537a086827814a9699864dfc12503b8fc69687",
+      "size": 11364,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/6b537a086827814a9699864dfc12503b8fc69687"
+    },
+    {
+      "path": "LICENSE-MIT",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ef3823ef88d61cc6c80e85c19b07f74581a510fb",
+      "size": 1088,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/ef3823ef88d61cc6c80e85c19b07f74581a510fb"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "890ad72cd0128f1a711c5d8bcb07c9beac040d83",
+      "size": 855,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/890ad72cd0128f1a711c5d8bcb07c9beac040d83"
+    },
+    {
+      "path": "VERSION_SRC",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "562f1d14d4fb1cb6107cf6f1bc0f3044e519cd20",
+      "size": 137,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/562f1d14d4fb1cb6107cf6f1bc0f3044e519cd20"
+    },
+    {
+      "path": "boards",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "f7c194b2b5b382e9d47adabe949a8e4c3cd6cf4b",
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/trees/f7c194b2b5b382e9d47adabe949a8e4c3cd6cf4b"
+    },
+    {
+      "path": "boards/mocha-elec",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "2c38f145acdd49b33984f27ba0d3587f698f04a8",
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/trees/2c38f145acdd49b33984f27ba0d3587f698f04a8"
+    },
+    {
+      "path": "boards/mocha-elec/mochi",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d88eedc873c297324da0e1d63ea3536666cd2c53",
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/trees/d88eedc873c297324da0e1d63ea3536666cd2c53"
+    },
+    {
+      "path": "boards/mocha-elec/mochi/Kconfig.mochi_uf2",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "00896043c5e19ca9fe1a2295c24adfc5d93f5096",
+      "size": 134,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/00896043c5e19ca9fe1a2295c24adfc5d93f5096"
+    },
+    {
+      "path": "boards/mocha-elec/mochi/board.cmake",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b88449407cd02682a54d622588b6ad6fe7b7ae95",
+      "size": 389,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/b88449407cd02682a54d622588b6ad6fe7b7ae95"
+    },
+    {
+      "path": "boards/mocha-elec/mochi/board.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "73f3b28040bc70ce4a18f355d53ba955b2ca8dcc",
+      "size": 180,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/73f3b28040bc70ce4a18f355d53ba955b2ca8dcc"
+    },
+    {
+      "path": "boards/mocha-elec/mochi/mochi_uf2.dts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "33b3727ace8430854faa6686a2ee55fbd3d893f6",
+      "size": 3390,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/33b3727ace8430854faa6686a2ee55fbd3d893f6"
+    },
+    {
+      "path": "boards/mocha-elec/mochi/mochi_uf2.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3e721d391eb5d35d919ed3dc344016ebc53c38d8",
+      "size": 229,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/3e721d391eb5d35d919ed3dc344016ebc53c38d8"
+    },
+    {
+      "path": "boards/mocha-elec/mochi/mochi_uf2_defconfig",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0863afbbc663479e31d4f027a7cfeaa99bd931e1",
+      "size": 431,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/0863afbbc663479e31d4f027a7cfeaa99bd931e1"
+    },
+    {
+      "path": "boards/nordic",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "14db14d68aac4415dbea0395b1861fc64183da02",
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/trees/14db14d68aac4415dbea0395b1861fc64183da02"
+    },
+    {
+      "path": "boards/nordic/promicro_uf2",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b6641ff13afd6349bde339114493127fa1c74d2d",
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/trees/b6641ff13afd6349bde339114493127fa1c74d2d"
+    },
+    {
+      "path": "boards/nordic/promicro_uf2/CMakeLists.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "218a0602483ab4cb4f1dc256ed5b5cd8161e42ba",
+      "size": 88,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/218a0602483ab4cb4f1dc256ed5b5cd8161e42ba"
+    },
+    {
+      "path": "boards/nordic/promicro_uf2/Kconfig.promicro_uf2",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ecdd6a83c963e57960db47d09c1179454e20b468",
+      "size": 137,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/ecdd6a83c963e57960db47d09c1179454e20b468"
+    },
+    {
+      "path": "boards/nordic/promicro_uf2/board.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c75059548dfdace3a0933825839566cf14485419",
+      "size": 2057,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/c75059548dfdace3a0933825839566cf14485419"
+    },
+    {
+      "path": "boards/nordic/promicro_uf2/board.cmake",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0015cf32a43089b8e9875234d8c10178911dd197",
+      "size": 389,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/0015cf32a43089b8e9875234d8c10178911dd197"
+    },
+    {
+      "path": "boards/nordic/promicro_uf2/board.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "61de4c29414e33672c5edd79122b2d3d68f0fbe0",
+      "size": 486,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/61de4c29414e33672c5edd79122b2d3d68f0fbe0"
+    },
+    {
+      "path": "boards/nordic/promicro_uf2/promicro_uf2.dts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8eb5abe4e4a82a211433e188f2b3b2b2a776d32d",
+      "size": 3998,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/8eb5abe4e4a82a211433e188f2b3b2b2a776d32d"
+    },
+    {
+      "path": "boards/nordic/promicro_uf2/promicro_uf2.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "118fff087e2ed7f603959b5c29c430c178576a6b",
+      "size": 232,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/118fff087e2ed7f603959b5c29c430c178576a6b"
+    },
+    {
+      "path": "boards/nordic/promicro_uf2/promicro_uf2_chrysalis.dts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8334fa11b9ff83e1c14daa3f1eff93134a498e66",
+      "size": 1414,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/8334fa11b9ff83e1c14daa3f1eff93134a498e66"
+    },
+    {
+      "path": "boards/nordic/promicro_uf2/promicro_uf2_chrysalis.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "202d2625aac072342b563dd04433b8730afa4cc2",
+      "size": 261,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/202d2625aac072342b563dd04433b8730afa4cc2"
+    },
+    {
+      "path": "boards/nordic/promicro_uf2/promicro_uf2_chrysalis_defconfig",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "23bce79d53d2d4a1f15141b3f3809a5e0575c101",
+      "size": 450,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/23bce79d53d2d4a1f15141b3f3809a5e0575c101"
+    },
+    {
+      "path": "boards/nordic/promicro_uf2/promicro_uf2_defconfig",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fb9d79b7b62e4175321d1764c8c37f2a09b470e5",
+      "size": 426,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/fb9d79b7b62e4175321d1764c8c37f2a09b470e5"
+    },
+    {
+      "path": "boards/nordic/promicro_uf2/promicro_uf2_i2c.dts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0e2c3109dd2ee3041f5fdd719205233a3192dc85",
+      "size": 147,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/0e2c3109dd2ee3041f5fdd719205233a3192dc85"
+    },
+    {
+      "path": "boards/nordic/promicro_uf2/promicro_uf2_i2c.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d74097755eca19366b3fcb48f8004cf4285a4878",
+      "size": 249,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/d74097755eca19366b3fcb48f8004cf4285a4878"
+    },
+    {
+      "path": "boards/nordic/promicro_uf2/promicro_uf2_i2c_defconfig",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "afaf0b47756db2a171e44dc28106d9d4b11202e0",
+      "size": 427,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/afaf0b47756db2a171e44dc28106d9d4b11202e0"
+    },
+    {
+      "path": "boards/nordic/promicro_uf2/promicro_uf2_smspi.dts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ca4a3eae6a9862d34690a57e5c9eeeeade7ba7a3",
+      "size": 819,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/ca4a3eae6a9862d34690a57e5c9eeeeade7ba7a3"
+    },
+    {
+      "path": "boards/nordic/promicro_uf2/promicro_uf2_smspi.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "99a6b051b37ef399cc4106712ab176c45b929bce",
+      "size": 392,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/99a6b051b37ef399cc4106712ab176c45b929bce"
+    },
+    {
+      "path": "boards/nordic/promicro_uf2/promicro_uf2_smspi_defconfig",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "336ca75203ae5535f74571e5ac9736acde6aec05",
+      "size": 618,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/336ca75203ae5535f74571e5ac9736acde6aec05"
+    },
+    {
+      "path": "boards/nordic/promicro_uf2/promicro_uf2_spi.dts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "89abb64a66f4570fde53a9fc5a194b514bbaed72",
+      "size": 147,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/89abb64a66f4570fde53a9fc5a194b514bbaed72"
+    },
+    {
+      "path": "boards/nordic/promicro_uf2/promicro_uf2_spi.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "81abb3f7e104ae3c8cdaa197b4a5052234a6c5fa",
+      "size": 249,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/81abb3f7e104ae3c8cdaa197b4a5052234a6c5fa"
+    },
+    {
+      "path": "boards/nordic/promicro_uf2/promicro_uf2_spi_defconfig",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "afaf0b47756db2a171e44dc28106d9d4b11202e0",
+      "size": 427,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/afaf0b47756db2a171e44dc28106d9d4b11202e0"
+    },
+    {
+      "path": "boards/nordic/promicro_uf2/promicro_uf2_stackedi2c.dts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0da25debf58a959e0de856e4bb99563ed9b62d67",
+      "size": 907,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/0da25debf58a959e0de856e4bb99563ed9b62d67"
+    },
+    {
+      "path": "boards/nordic/promicro_uf2/promicro_uf2_stackedi2c.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "19ea1affb9afaf3abc2b8a247166253655a3fea5",
+      "size": 263,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/19ea1affb9afaf3abc2b8a247166253655a3fea5"
+    },
+    {
+      "path": "boards/nordic/promicro_uf2/promicro_uf2_stackedi2c_defconfig",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fb9d79b7b62e4175321d1764c8c37f2a09b470e5",
+      "size": 426,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/fb9d79b7b62e4175321d1764c8c37f2a09b470e5"
+    },
+    {
+      "path": "boards/nordic/promicro_uf2/promicro_uf2_stackedspi.dts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "513d569e89e0f9ad279690ab1f94e4132efdf3de",
+      "size": 1036,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/513d569e89e0f9ad279690ab1f94e4132efdf3de"
+    },
+    {
+      "path": "boards/nordic/promicro_uf2/promicro_uf2_stackedspi.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b71dd2149d4a299cab838bcf79e657e096fdcf62",
+      "size": 263,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/b71dd2149d4a299cab838bcf79e657e096fdcf62"
+    },
+    {
+      "path": "boards/nordic/promicro_uf2/promicro_uf2_stackedspi_defconfig",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fb9d79b7b62e4175321d1764c8c37f2a09b470e5",
+      "size": 426,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/fb9d79b7b62e4175321d1764c8c37f2a09b470e5"
+    },
+    {
+      "path": "boards/nordic/test54l",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "32dfa7a61ab1cc9d0e7f1f3c018eb26d0be7eadb",
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/trees/32dfa7a61ab1cc9d0e7f1f3c018eb26d0be7eadb"
+    },
+    {
+      "path": "boards/nordic/test54l/CMakeLists.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "218a0602483ab4cb4f1dc256ed5b5cd8161e42ba",
+      "size": 88,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/218a0602483ab4cb4f1dc256ed5b5cd8161e42ba"
+    },
+    {
+      "path": "boards/nordic/test54l/Kconfig.test54l",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "67268e0901279d689e57be93e4a194e44440921a",
+      "size": 190,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/67268e0901279d689e57be93e4a194e44440921a"
+    },
+    {
+      "path": "boards/nordic/test54l/board.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c1efa12e149c7b3646eaabb6411263a8aa055891",
+      "size": 718,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/c1efa12e149c7b3646eaabb6411263a8aa055891"
+    },
+    {
+      "path": "boards/nordic/test54l/board.cmake",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a014f429a052a6cbfd3d454eab53fba7fe26373a",
+      "size": 356,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/a014f429a052a6cbfd3d454eab53fba7fe26373a"
+    },
+    {
+      "path": "boards/nordic/test54l/board.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "afd32b44871c80740b6e56956a36c7d28ea40592",
+      "size": 143,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/afd32b44871c80740b6e56956a36c7d28ea40592"
+    },
+    {
+      "path": "boards/nordic/test54l/pre_dt_board.cmake",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "519d7844635e0d26be7af5b70a8189a4bfed7bb2",
+      "size": 135,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/519d7844635e0d26be7af5b70a8189a4bfed7bb2"
+    },
+    {
+      "path": "boards/nordic/test54l/test54l-pinctrl.dtsi",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9d4cddeeda4f2b3b439bfb46ec6b7c5d74b0f002",
+      "size": 643,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/9d4cddeeda4f2b3b439bfb46ec6b7c5d74b0f002"
+    },
+    {
+      "path": "boards/nordic/test54l/test54l_nrf54l15_cpuapp.dts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4cb232da4ae795b423e2b1f02e8701db256973a7",
+      "size": 2582,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/4cb232da4ae795b423e2b1f02e8701db256973a7"
+    },
+    {
+      "path": "boards/nordic/test54l/test54l_nrf54l15_cpuapp.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "88e6f1490fc46f55e0d97778b1e37b69d2c7c040",
+      "size": 192,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/88e6f1490fc46f55e0d97778b1e37b69d2c7c040"
+    },
+    {
+      "path": "boards/nordic/test54l/test54l_nrf54l15_cpuapp_defconfig",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "87afac16faf8ceb8b3f316a2d705d529b049bf07",
+      "size": 201,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/87afac16faf8ceb8b3f316a2d705d529b049bf07"
+    },
+    {
+      "path": "boards/nordic/test805",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "80c487104700a5cc9e6b737a808ff58d91e1b08a",
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/trees/80c487104700a5cc9e6b737a808ff58d91e1b08a"
+    },
+    {
+      "path": "boards/nordic/test805/Kconfig.test805",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "130d39553f0e252c5d969b0fed338f7067e15bdc",
+      "size": 132,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/130d39553f0e252c5d969b0fed338f7067e15bdc"
+    },
+    {
+      "path": "boards/nordic/test805/board.cmake",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8ef9933a7e45dd5b7d6164c575fa9f849772e9ea",
+      "size": 389,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/8ef9933a7e45dd5b7d6164c575fa9f849772e9ea"
+    },
+    {
+      "path": "boards/nordic/test805/board.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "35d5ef416fcfd3593d511d14e2ad571e3ffc7bab",
+      "size": 175,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/35d5ef416fcfd3593d511d14e2ad571e3ffc7bab"
+    },
+    {
+      "path": "boards/nordic/test805/test805.dts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0b5da7e2944d8a912af6bca84c8c10a52d079ec2",
+      "size": 1503,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/0b5da7e2944d8a912af6bca84c8c10a52d079ec2"
+    },
+    {
+      "path": "boards/nordic/test805/test805_defconfig",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "428efaeb87aa5f0914daa9f2da955902298185cc",
+      "size": 131,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/428efaeb87aa5f0914daa9f2da955902298185cc"
+    },
+    {
+      "path": "boards/nrf21540dk_nrf52840.conf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "be057ba63aec6e0e7d9d6620b297b384e2ba082f",
+      "size": 137,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/be057ba63aec6e0e7d9d6620b297b384e2ba082f"
+    },
+    {
+      "path": "boards/nrf21540dk_nrf52840.overlay",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "74eeb0f1495caa5f9160bf9801ab77b1a8fc0816",
+      "size": 1694,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/74eeb0f1495caa5f9160bf9801ab77b1a8fc0816"
+    },
+    {
+      "path": "boards/nrf52840dk_nrf52840.conf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c7dbb5bdd2e277dd63c376621c4a34ac9cad2e79",
+      "size": 137,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/c7dbb5bdd2e277dd63c376621c4a34ac9cad2e79"
+    },
+    {
+      "path": "boards/nrf52840dk_nrf52840.overlay",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c70a117ad9f792a1d4f5b391c1fafd396c7662b6",
+      "size": 1634,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/c70a117ad9f792a1d4f5b391c1fafd396c7662b6"
+    },
+    {
+      "path": "boards/nrf52840dongle_nrf52840.conf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4d50485ab0d15d830de5f747ea79fc5a91dd1275",
+      "size": 165,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/4d50485ab0d15d830de5f747ea79fc5a91dd1275"
+    },
+    {
+      "path": "boards/nrf52840dongle_nrf52840.overlay",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d67d1f9b9f1e2f5e69425776b85f4b80adeb4d4c",
+      "size": 1013,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/d67d1f9b9f1e2f5e69425776b85f4b80adeb4d4c"
+    },
+    {
+      "path": "boards/nrf52dk_nrf52832.overlay",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "00a5b2bace55e0cf83e17c15677012be9cde019b",
+      "size": 1382,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/00a5b2bace55e0cf83e17c15677012be9cde019b"
+    },
+    {
+      "path": "boards/nrf5340dk_nrf5340_cpuapp.conf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dcdbef4ac9cf308cdd9ef0e1a50878c9ee0b8552",
+      "size": 150,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/dcdbef4ac9cf308cdd9ef0e1a50878c9ee0b8552"
+    },
+    {
+      "path": "boards/nrf5340dk_nrf5340_cpuapp.overlay",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "551f41db4f2f62c9bd4dcae9a448da1f3d14e2c4",
+      "size": 1562,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/551f41db4f2f62c9bd4dcae9a448da1f3d14e2c4"
+    },
+    {
+      "path": "boards/nrf54l15dk_nrf54l15_cpuapp.overlay",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7792933d604b75be8238c0a983cc4b1ca172e9db",
+      "size": 1550,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/7792933d604b75be8238c0a983cc4b1ca172e9db"
+    },
+    {
+      "path": "boards/sctanf",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "3b9e332f6f0a6b0bcf9363de2eee7fac0fbcaf7c",
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/trees/3b9e332f6f0a6b0bcf9363de2eee7fac0fbcaf7c"
+    },
+    {
+      "path": "boards/sctanf/slimenrf_r1",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "2b5d8672b8be9b0af719c281e6698b7e4cb1ed7e",
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/trees/2b5d8672b8be9b0af719c281e6698b7e4cb1ed7e"
+    },
+    {
+      "path": "boards/sctanf/slimenrf_r1/Kconfig.slimenrf_r1",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "16ac60bf1f7951b544ac5dc0f12e3838b1e46af3",
+      "size": 136,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/16ac60bf1f7951b544ac5dc0f12e3838b1e46af3"
+    },
+    {
+      "path": "boards/sctanf/slimenrf_r1/board.cmake",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f41634aec1a5495536c91fa27cb8ab4a82aa31e7",
+      "size": 381,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/f41634aec1a5495536c91fa27cb8ab4a82aa31e7"
+    },
+    {
+      "path": "boards/sctanf/slimenrf_r1/board.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "beceae0e76f33e3cf90665fbbb576720f681896e",
+      "size": 183,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/beceae0e76f33e3cf90665fbbb576720f681896e"
+    },
+    {
+      "path": "boards/sctanf/slimenrf_r1/slimenrf_r1.dts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ed2f605021e2a7816ea3f057496b98d36f9a0650",
+      "size": 2572,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/ed2f605021e2a7816ea3f057496b98d36f9a0650"
+    },
+    {
+      "path": "boards/sctanf/slimenrf_r1/slimenrf_r1.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8426dcfccc0135e17be2b67fc1039c5c61445e86",
+      "size": 230,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/8426dcfccc0135e17be2b67fc1039c5c61445e86"
+    },
+    {
+      "path": "boards/sctanf/slimenrf_r1/slimenrf_r1_defconfig",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "87ee8d3f0068e9a029d24a3610e55485b29acd82",
+      "size": 234,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/87ee8d3f0068e9a029d24a3610e55485b29acd82"
+    },
+    {
+      "path": "boards/sctanf/slimenrf_r2",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "a128185eeca6bcc622416b4145e178560ad358e0",
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/trees/a128185eeca6bcc622416b4145e178560ad358e0"
+    },
+    {
+      "path": "boards/sctanf/slimenrf_r2/Kconfig.slimenrf_r2",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c7356b71066b5548fdd8e3327e42c3f187c33665",
+      "size": 136,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/c7356b71066b5548fdd8e3327e42c3f187c33665"
+    },
+    {
+      "path": "boards/sctanf/slimenrf_r2/board.cmake",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1a86030b269140b66ee165eca49e25a41daf7db7",
+      "size": 381,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/1a86030b269140b66ee165eca49e25a41daf7db7"
+    },
+    {
+      "path": "boards/sctanf/slimenrf_r2/board.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b534a4f13f7d129c34dcf31100527353ad01d7a7",
+      "size": 183,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/b534a4f13f7d129c34dcf31100527353ad01d7a7"
+    },
+    {
+      "path": "boards/sctanf/slimenrf_r2/slimenrf_r2.dts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0b8f064ac98d2559ca66dee1727db56c7d275fb1",
+      "size": 2378,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/0b8f064ac98d2559ca66dee1727db56c7d275fb1"
+    },
+    {
+      "path": "boards/sctanf/slimenrf_r2/slimenrf_r2.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5194fb98d4eccfa32a2864732feadb949564c20f",
+      "size": 228,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/5194fb98d4eccfa32a2864732feadb949564c20f"
+    },
+    {
+      "path": "boards/sctanf/slimenrf_r2/slimenrf_r2_defconfig",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "87ee8d3f0068e9a029d24a3610e55485b29acd82",
+      "size": 234,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/87ee8d3f0068e9a029d24a3610e55485b29acd82"
+    },
+    {
+      "path": "boards/sctanf/slimenrf_r3",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "1900e778f8b625294c08c38f503533224a113c2b",
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/trees/1900e778f8b625294c08c38f503533224a113c2b"
+    },
+    {
+      "path": "boards/sctanf/slimenrf_r3/Kconfig.slimenrf_r3",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d732889991d2a95bc498f45715c31bd888563800",
+      "size": 136,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/d732889991d2a95bc498f45715c31bd888563800"
+    },
+    {
+      "path": "boards/sctanf/slimenrf_r3/board.cmake",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0015cf32a43089b8e9875234d8c10178911dd197",
+      "size": 389,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/0015cf32a43089b8e9875234d8c10178911dd197"
+    },
+    {
+      "path": "boards/sctanf/slimenrf_r3/board.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "126cb575f85521ee4a20a120b096d8fc909765e8",
+      "size": 219,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/126cb575f85521ee4a20a120b096d8fc909765e8"
+    },
+    {
+      "path": "boards/sctanf/slimenrf_r3/slimenrf_r3.dts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f01b0dec28d53f1f4b24a6dacdddf836194172d3",
+      "size": 3022,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/f01b0dec28d53f1f4b24a6dacdddf836194172d3"
+    },
+    {
+      "path": "boards/sctanf/slimenrf_r3/slimenrf_r3.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2e1f5b8f6017e21fae67aca8c86a199d7c293211",
+      "size": 230,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/2e1f5b8f6017e21fae67aca8c86a199d7c293211"
+    },
+    {
+      "path": "boards/sctanf/slimenrf_r3/slimenrf_r3_defconfig",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "152b28462eea63ac87ce65f7af212bb9deb41886",
+      "size": 322,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/152b28462eea63ac87ce65f7af212bb9deb41886"
+    },
+    {
+      "path": "boards/sctanf/slimenrf_r3/slimenrf_r3_nrf52840_uf2.dts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a71f753b0723c50208d0a0cfbfc2f75fbd21f69b",
+      "size": 124,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/a71f753b0723c50208d0a0cfbfc2f75fbd21f69b"
+    },
+    {
+      "path": "boards/sctanf/slimenrf_r3/slimenrf_r3_nrf52840_uf2.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a37a0d755291195d7b80f0821c1ba4780ebace05",
+      "size": 247,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/a37a0d755291195d7b80f0821c1ba4780ebace05"
+    },
+    {
+      "path": "boards/sctanf/slimenrf_r3/slimenrf_r3_nrf52840_uf2_defconfig",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b98a50c602e8fd9f5428deefd5ef0563e3917cf3",
+      "size": 428,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/b98a50c602e8fd9f5428deefd5ef0563e3917cf3"
+    },
+    {
+      "path": "boards/slimevr",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "a3cadd3b2465658ffe2782bbf466eb6cff21a147",
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/trees/a3cadd3b2465658ffe2782bbf466eb6cff21a147"
+    },
+    {
+      "path": "boards/slimevr/slimevrmini_p1_uf2",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "c525d9ac009ba5dbe9252d5df48f31d2e0586948",
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/trees/c525d9ac009ba5dbe9252d5df48f31d2e0586948"
+    },
+    {
+      "path": "boards/slimevr/slimevrmini_p1_uf2/Kconfig.slimevrmini_p1_uf2",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3c59a29d29f4df9c3ff946c26a7036100051cf7e",
+      "size": 143,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/3c59a29d29f4df9c3ff946c26a7036100051cf7e"
+    },
+    {
+      "path": "boards/slimevr/slimevrmini_p1_uf2/board.cmake",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b88449407cd02682a54d622588b6ad6fe7b7ae95",
+      "size": 389,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/b88449407cd02682a54d622588b6ad6fe7b7ae95"
+    },
+    {
+      "path": "boards/slimevr/slimevrmini_p1_uf2/board.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8e32e1c57b8c303d7c69980eefd7f0ee356eeb6a",
+      "size": 195,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/8e32e1c57b8c303d7c69980eefd7f0ee356eeb6a"
+    },
+    {
+      "path": "boards/slimevr/slimevrmini_p1_uf2/slimevrmini_p1_uf2.dts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2418193ac99ac4c6036905ccf514b51dfdd61890",
+      "size": 2813,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/2418193ac99ac4c6036905ccf514b51dfdd61890"
+    },
+    {
+      "path": "boards/slimevr/slimevrmini_p1_uf2/slimevrmini_p1_uf2.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "125d03043f806f94c7b56cba813504735484ffb1",
+      "size": 244,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/125d03043f806f94c7b56cba813504735484ffb1"
+    },
+    {
+      "path": "boards/slimevr/slimevrmini_p1_uf2/slimevrmini_p1_uf2_defconfig",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2f17a0c4735de2fa0aa6588091df5cb23a2e22fa",
+      "size": 424,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/2f17a0c4735de2fa0aa6588091df5cb23a2e22fa"
+    },
+    {
+      "path": "boards/slimevr/slimevrmini_p2_uf2",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "c9a4f7aa5d36746eb0a5380581f9bf4947b5ecbe",
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/trees/c9a4f7aa5d36746eb0a5380581f9bf4947b5ecbe"
+    },
+    {
+      "path": "boards/slimevr/slimevrmini_p2_uf2/Kconfig.slimevrmini_p2_uf2",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6d64fd877b78dcd0ab2bba9a83e7eff315870554",
+      "size": 143,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/6d64fd877b78dcd0ab2bba9a83e7eff315870554"
+    },
+    {
+      "path": "boards/slimevr/slimevrmini_p2_uf2/board.cmake",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b88449407cd02682a54d622588b6ad6fe7b7ae95",
+      "size": 389,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/b88449407cd02682a54d622588b6ad6fe7b7ae95"
+    },
+    {
+      "path": "boards/slimevr/slimevrmini_p2_uf2/board.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "790344f907f19f6084581a0ca19cda235bcaa9df",
+      "size": 195,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/790344f907f19f6084581a0ca19cda235bcaa9df"
+    },
+    {
+      "path": "boards/slimevr/slimevrmini_p2_uf2/slimevrmini_p2_uf2.dts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cf194fb5a997a1b76f24d959a5483bf33ec1f707",
+      "size": 3008,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/cf194fb5a997a1b76f24d959a5483bf33ec1f707"
+    },
+    {
+      "path": "boards/slimevr/slimevrmini_p2_uf2/slimevrmini_p2_uf2.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d93557b0e231c432cb2bbc85e914ab884404150e",
+      "size": 244,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/d93557b0e231c432cb2bbc85e914ab884404150e"
+    },
+    {
+      "path": "boards/slimevr/slimevrmini_p2_uf2/slimevrmini_p2_uf2_defconfig",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a286139201c7646386ead453a104a72b8ef6ed85",
+      "size": 424,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/a286139201c7646386ead453a104a72b8ef6ed85"
+    },
+    {
+      "path": "boards/slimevr/slimevrmini_p3r6_uf2",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "c82637151b1cf36d6d1680dfd9d11b331050a438",
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/trees/c82637151b1cf36d6d1680dfd9d11b331050a438"
+    },
+    {
+      "path": "boards/slimevr/slimevrmini_p3r6_uf2/Kconfig.slimevrmini_p3r6_uf2",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "df6276b4bee57b76d5b4e531baffb93a342acb4a",
+      "size": 145,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/df6276b4bee57b76d5b4e531baffb93a342acb4a"
+    },
+    {
+      "path": "boards/slimevr/slimevrmini_p3r6_uf2/board.cmake",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b88449407cd02682a54d622588b6ad6fe7b7ae95",
+      "size": 389,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/b88449407cd02682a54d622588b6ad6fe7b7ae95"
+    },
+    {
+      "path": "boards/slimevr/slimevrmini_p3r6_uf2/board.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a959315a3075c89471ab7787d036a3e1cdc42624",
+      "size": 192,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/a959315a3075c89471ab7787d036a3e1cdc42624"
+    },
+    {
+      "path": "boards/slimevr/slimevrmini_p3r6_uf2/slimevrmini_p3r6_uf2.dts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5793ccfd3905f2924ab55870256333898214b6ec",
+      "size": 2996,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/5793ccfd3905f2924ab55870256333898214b6ec"
+    },
+    {
+      "path": "boards/slimevr/slimevrmini_p3r6_uf2/slimevrmini_p3r6_uf2.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9d57c7dfbbe9868ac458480e83f3000d4cee772b",
+      "size": 248,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/9d57c7dfbbe9868ac458480e83f3000d4cee772b"
+    },
+    {
+      "path": "boards/slimevr/slimevrmini_p3r6_uf2/slimevrmini_p3r6_uf2_defconfig",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d6d2a5538af8b18ee6f0260941ff4262fb0ae369",
+      "size": 418,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/d6d2a5538af8b18ee6f0260941ff4262fb0ae369"
+    },
+    {
+      "path": "boards/slimevr/slimevrmini_p3r7_uf2",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b9492aeb05fdb3edfe68dcc766d0eee650c4dc4c",
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/trees/b9492aeb05fdb3edfe68dcc766d0eee650c4dc4c"
+    },
+    {
+      "path": "boards/slimevr/slimevrmini_p3r7_uf2/Kconfig.slimevrmini_p3r7_uf2",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f6948e7c452f5079597b142f4679fbc34cd5027c",
+      "size": 145,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/f6948e7c452f5079597b142f4679fbc34cd5027c"
+    },
+    {
+      "path": "boards/slimevr/slimevrmini_p3r7_uf2/board.cmake",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b88449407cd02682a54d622588b6ad6fe7b7ae95",
+      "size": 389,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/b88449407cd02682a54d622588b6ad6fe7b7ae95"
+    },
+    {
+      "path": "boards/slimevr/slimevrmini_p3r7_uf2/board.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5bfae1cabaf87b4d2b108b9e3ed07b9974a95e4e",
+      "size": 192,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/5bfae1cabaf87b4d2b108b9e3ed07b9974a95e4e"
+    },
+    {
+      "path": "boards/slimevr/slimevrmini_p3r7_uf2/slimevrmini_p3r7_uf2.dts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dc6bba4fb8e9662462014bc968f46dfe4d7bc5c9",
+      "size": 2859,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/dc6bba4fb8e9662462014bc968f46dfe4d7bc5c9"
+    },
+    {
+      "path": "boards/slimevr/slimevrmini_p3r7_uf2/slimevrmini_p3r7_uf2.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8823fac6bdb3d6e697be2f6778fe1485ea5dc09a",
+      "size": 248,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/8823fac6bdb3d6e697be2f6778fe1485ea5dc09a"
+    },
+    {
+      "path": "boards/slimevr/slimevrmini_p3r7_uf2/slimevrmini_p3r7_uf2_defconfig",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5ae51991d30693af2bcab4d926b244880c76a09c",
+      "size": 418,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/5ae51991d30693af2bcab4d926b244880c76a09c"
+    },
+    {
+      "path": "boards/slimevr/slimevrmini_p4_uf2",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b7f7f8a65046cac970f05089f8b4534d4c657772",
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/trees/b7f7f8a65046cac970f05089f8b4534d4c657772"
+    },
+    {
+      "path": "boards/slimevr/slimevrmini_p4_uf2/Kconfig.slimevrmini_p4_uf2",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "eb4d7439ddfac78866d0eaf9e38553241c84f145",
+      "size": 143,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/eb4d7439ddfac78866d0eaf9e38553241c84f145"
+    },
+    {
+      "path": "boards/slimevr/slimevrmini_p4_uf2/board.cmake",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b88449407cd02682a54d622588b6ad6fe7b7ae95",
+      "size": 389,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/b88449407cd02682a54d622588b6ad6fe7b7ae95"
+    },
+    {
+      "path": "boards/slimevr/slimevrmini_p4_uf2/board.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3ec7339e552802842c2e3ba46830ba7c6586179e",
+      "size": 193,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/3ec7339e552802842c2e3ba46830ba7c6586179e"
+    },
+    {
+      "path": "boards/slimevr/slimevrmini_p4_uf2/slimevrmini_p4_uf2.dts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f62cfb793923232b64147c231f86bc5f9f3f9e4f",
+      "size": 3588,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/f62cfb793923232b64147c231f86bc5f9f3f9e4f"
+    },
+    {
+      "path": "boards/slimevr/slimevrmini_p4_uf2/slimevrmini_p4_uf2.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "def4fcb53e2232e7587781511d838de550b5dfeb",
+      "size": 244,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/def4fcb53e2232e7587781511d838de550b5dfeb"
+    },
+    {
+      "path": "boards/slimevr/slimevrmini_p4_uf2/slimevrmini_p4_uf2_defconfig",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9ba0b00f8681cffa57e3c4d039ceded758cb29f1",
+      "size": 468,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/9ba0b00f8681cffa57e3c4d039ceded758cb29f1"
+    },
+    {
+      "path": "boards/slimevr/slimevrmini_p4r11_uf2",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b89ccdcc524f6f19ed155196bd2272bed3cd0060",
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/trees/b89ccdcc524f6f19ed155196bd2272bed3cd0060"
+    },
+    {
+      "path": "boards/slimevr/slimevrmini_p4r11_uf2/Kconfig.slimevrmini_p4r11_uf2",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "167131cf38a8569d1f011d1d2a6c3123356d1e85",
+      "size": 146,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/167131cf38a8569d1f011d1d2a6c3123356d1e85"
+    },
+    {
+      "path": "boards/slimevr/slimevrmini_p4r11_uf2/board.cmake",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b88449407cd02682a54d622588b6ad6fe7b7ae95",
+      "size": 389,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/b88449407cd02682a54d622588b6ad6fe7b7ae95"
+    },
+    {
+      "path": "boards/slimevr/slimevrmini_p4r11_uf2/board.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "22ffb2428c5b03052a99900aac07dffcb6fc0402",
+      "size": 199,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/22ffb2428c5b03052a99900aac07dffcb6fc0402"
+    },
+    {
+      "path": "boards/slimevr/slimevrmini_p4r11_uf2/slimevrmini_p4r11_uf2.dts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dba3359a5e73e6a840db61d1a72f559799c2481a",
+      "size": 3459,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/dba3359a5e73e6a840db61d1a72f559799c2481a"
+    },
+    {
+      "path": "boards/slimevr/slimevrmini_p4r11_uf2/slimevrmini_p4r11_uf2.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2c91bc97ccf8cd539229c186e11f5e19542085aa",
+      "size": 250,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/2c91bc97ccf8cd539229c186e11f5e19542085aa"
+    },
+    {
+      "path": "boards/slimevr/slimevrmini_p4r11_uf2/slimevrmini_p4r11_uf2_defconfig",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a5fa05095bcdacf42b2632828f9f0bda62548f25",
+      "size": 502,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/a5fa05095bcdacf42b2632828f9f0bda62548f25"
+    },
+    {
+      "path": "boards/slimevr/slimevrmini_p4r9_uf2",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "92712d16d5dbd9ca6dd2cfa74d022044ca20a48e",
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/trees/92712d16d5dbd9ca6dd2cfa74d022044ca20a48e"
+    },
+    {
+      "path": "boards/slimevr/slimevrmini_p4r9_uf2/Kconfig.slimevrmini_p4r9_uf2",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9f3b83bc51bf13e873b6fdd3f2afabee80b15850",
+      "size": 145,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/9f3b83bc51bf13e873b6fdd3f2afabee80b15850"
+    },
+    {
+      "path": "boards/slimevr/slimevrmini_p4r9_uf2/board.cmake",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b88449407cd02682a54d622588b6ad6fe7b7ae95",
+      "size": 389,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/b88449407cd02682a54d622588b6ad6fe7b7ae95"
+    },
+    {
+      "path": "boards/slimevr/slimevrmini_p4r9_uf2/board.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0d3cb5dc800fd7f8b57e113363e7fb76ae3f9946",
+      "size": 197,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/0d3cb5dc800fd7f8b57e113363e7fb76ae3f9946"
+    },
+    {
+      "path": "boards/slimevr/slimevrmini_p4r9_uf2/slimevrmini_p4r9_uf2.dts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3d97ed484c676a7d40f2968a1725f38a7b1bae11",
+      "size": 3457,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/3d97ed484c676a7d40f2968a1725f38a7b1bae11"
+    },
+    {
+      "path": "boards/slimevr/slimevrmini_p4r9_uf2/slimevrmini_p4r9_uf2.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "21eb3d4cacf25c714856f3f75f250d0744387e80",
+      "size": 248,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/21eb3d4cacf25c714856f3f75f250d0744387e80"
+    },
+    {
+      "path": "boards/slimevr/slimevrmini_p4r9_uf2/slimevrmini_p4r9_uf2_defconfig",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e936838600ffa6dcb850ca8e689ea1f32665a2df",
+      "size": 501,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/e936838600ffa6dcb850ca8e689ea1f32665a2df"
+    },
+    {
+      "path": "boards/xiao_ble.conf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "14622699b5530bdb69b7ee635e9d096cd01e4ee2",
+      "size": 183,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/14622699b5530bdb69b7ee635e9d096cd01e4ee2"
+    },
+    {
+      "path": "boards/xiao_ble.overlay",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "586e8dbae710d7b39a041f35b492051ae5955295",
+      "size": 2451,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/586e8dbae710d7b39a041f35b492051ae5955295"
+    },
+    {
+      "path": "boards/xiao_ble_nrf52840_sense.conf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2594ea46e4ae05e7ffd253cbc1c99c74547c2136",
+      "size": 189,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/2594ea46e4ae05e7ffd253cbc1c99c74547c2136"
+    },
+    {
+      "path": "boards/xiao_ble_nrf52840_sense.overlay",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "01391b0dd0ec6d309e3c90d1a56cefbb47ae8e50",
+      "size": 1947,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/01391b0dd0ec6d309e3c90d1a56cefbb47ae8e50"
+    },
+    {
+      "path": "pm_static",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "938b73ade715123e576d0272293d8ab665dae834",
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/trees/938b73ade715123e576d0272293d8ab665dae834"
+    },
+    {
+      "path": "pm_static/nrf52833_uf2.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b0a69e87d2cbae7678b088deaf70bea3f3dfa75b",
+      "size": 185,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/b0a69e87d2cbae7678b088deaf70bea3f3dfa75b"
+    },
+    {
+      "path": "pm_static/nrf52840_uf2.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "866cb3c3a33061e6d84888e50cb52f8e8e215f42",
+      "size": 186,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/866cb3c3a33061e6d84888e50cb52f8e8e215f42"
+    },
+    {
+      "path": "pm_static/nrf52840dongle.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "500191292aed4690072721a0c94bc44e51295f34",
+      "size": 95,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/500191292aed4690072721a0c94bc44e51295f34"
+    },
+    {
+      "path": "pm_static/xiao_ble.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8a6103e878335c34b440a65c765b34e1ad7f820f",
+      "size": 188,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/8a6103e878335c34b440a65c765b34e1ad7f820f"
+    },
+    {
+      "path": "prj.conf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b2e12d8364e3c102e46c1e4b8e526dc08e3cfdf8",
+      "size": 2868,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/b2e12d8364e3c102e46c1e4b8e526dc08e3cfdf8"
+    },
+    {
+      "path": "sample.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c039dcbf1c9ffb69c8a0259c765da4ee9a38390b",
+      "size": 328,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/c039dcbf1c9ffb69c8a0259c765da4ee9a38390b"
+    },
+    {
+      "path": "socs",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "66d696dae8453de8eaffa798a7a81420740d80a3",
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/trees/66d696dae8453de8eaffa798a7a81420740d80a3"
+    },
+    {
+      "path": "socs/nrf52805.overlay",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3669e5eae45527558f6deb6e2233ddd12869b0c",
+      "size": 440,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/a3669e5eae45527558f6deb6e2233ddd12869b0c"
+    },
+    {
+      "path": "socs/nrf52810.overlay",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3669e5eae45527558f6deb6e2233ddd12869b0c",
+      "size": 440,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/a3669e5eae45527558f6deb6e2233ddd12869b0c"
+    },
+    {
+      "path": "socs/nrf52811.overlay",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3669e5eae45527558f6deb6e2233ddd12869b0c",
+      "size": 440,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/a3669e5eae45527558f6deb6e2233ddd12869b0c"
+    },
+    {
+      "path": "socs/nrf52820.overlay",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "520cde9feee7deefbcff02742d2f47d3cccc68dd",
+      "size": 440,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/520cde9feee7deefbcff02742d2f47d3cccc68dd"
+    },
+    {
+      "path": "socs/nrf52832.overlay",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "520cde9feee7deefbcff02742d2f47d3cccc68dd",
+      "size": 440,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/520cde9feee7deefbcff02742d2f47d3cccc68dd"
+    },
+    {
+      "path": "socs/nrf52833.overlay",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fa76374b552082b5cfdf7bc7341163c6456267a0",
+      "size": 686,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/fa76374b552082b5cfdf7bc7341163c6456267a0"
+    },
+    {
+      "path": "socs/nrf52840.overlay",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6bbe4cf87c5ed838fd67bef548206bb24d83c5d7",
+      "size": 686,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/6bbe4cf87c5ed838fd67bef548206bb24d83c5d7"
+    },
+    {
+      "path": "socs/nrf52840_chrysalis.overlay",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6bbe4cf87c5ed838fd67bef548206bb24d83c5d7",
+      "size": 686,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/6bbe4cf87c5ed838fd67bef548206bb24d83c5d7"
+    },
+    {
+      "path": "socs/nrf52840_i2c.overlay",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6bbe4cf87c5ed838fd67bef548206bb24d83c5d7",
+      "size": 686,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/6bbe4cf87c5ed838fd67bef548206bb24d83c5d7"
+    },
+    {
+      "path": "socs/nrf52840_sense.overlay",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6bbe4cf87c5ed838fd67bef548206bb24d83c5d7",
+      "size": 686,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/6bbe4cf87c5ed838fd67bef548206bb24d83c5d7"
+    },
+    {
+      "path": "socs/nrf52840_smspi.overlay",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6bbe4cf87c5ed838fd67bef548206bb24d83c5d7",
+      "size": 686,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/6bbe4cf87c5ed838fd67bef548206bb24d83c5d7"
+    },
+    {
+      "path": "socs/nrf52840_spi.overlay",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6bbe4cf87c5ed838fd67bef548206bb24d83c5d7",
+      "size": 686,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/6bbe4cf87c5ed838fd67bef548206bb24d83c5d7"
+    },
+    {
+      "path": "socs/nrf52840_stackedi2c.overlay",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6bbe4cf87c5ed838fd67bef548206bb24d83c5d7",
+      "size": 686,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/6bbe4cf87c5ed838fd67bef548206bb24d83c5d7"
+    },
+    {
+      "path": "socs/nrf52840_stackedspi.overlay",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6bbe4cf87c5ed838fd67bef548206bb24d83c5d7",
+      "size": 686,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/6bbe4cf87c5ed838fd67bef548206bb24d83c5d7"
+    },
+    {
+      "path": "socs/nrf52840_uf2.overlay",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6bbe4cf87c5ed838fd67bef548206bb24d83c5d7",
+      "size": 686,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/6bbe4cf87c5ed838fd67bef548206bb24d83c5d7"
+    },
+    {
+      "path": "socs/nrf5340_cpuapp.overlay",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "04ce0a948225217bef94b82c212fd9549d3b6b46",
+      "size": 441,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/04ce0a948225217bef94b82c212fd9549d3b6b46"
+    },
+    {
+      "path": "socs/nrf54l15_cpuapp.overlay",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6f82f9a922c11f91847a553cbf9f5732f0e818c4",
+      "size": 453,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/6f82f9a922c11f91847a553cbf9f5732f0e818c4"
+    },
+    {
+      "path": "src",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9907dcf3db5beb4d37ab9ce8acb51a9ed503f5f1",
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/trees/9907dcf3db5beb4d37ab9ce8acb51a9ed503f5f1"
+    },
+    {
+      "path": "src/build_defines.h",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "68a031887655ce8b342c9b282ce1665d9545226c",
+      "size": 9290,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/68a031887655ce8b342c9b282ce1665d9545226c"
+    },
+    {
+      "path": "src/config.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bbaa88ec5abbec7636d6704794a62fea838ff846",
+      "size": 6501,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/bbaa88ec5abbec7636d6704794a62fea838ff846"
+    },
+    {
+      "path": "src/config.h",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4a7c632e24c70811a14897ed523fcb6d2482fd38",
+      "size": 2489,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/4a7c632e24c70811a14897ed523fcb6d2482fd38"
+    },
+    {
+      "path": "src/connection",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "a4ed05c66506f29a77293e1871a1a8a71cc9ac93",
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/trees/a4ed05c66506f29a77293e1871a1a8a71cc9ac93"
+    },
+    {
+      "path": "src/connection/connection.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a22f5e595d08ad13bac0da85edf6485599009bc7",
+      "size": 18653,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/a22f5e595d08ad13bac0da85edf6485599009bc7"
+    },
+    {
+      "path": "src/connection/connection.h",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cc68b6cd5fb6d36c1405a87a2dbe644bf16aa217",
+      "size": 2258,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/cc68b6cd5fb6d36c1405a87a2dbe644bf16aa217"
+    },
+    {
+      "path": "src/connection/esb.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7859b68a50900cc9489906b5189b2665bef62c2c",
+      "size": 16412,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/7859b68a50900cc9489906b5189b2665bef62c2c"
+    },
+    {
+      "path": "src/connection/esb.h",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ac41557111982b7af7ef32148deca8a73a158073",
+      "size": 2023,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/ac41557111982b7af7ef32148deca8a73a158073"
+    },
+    {
+      "path": "src/connection/timer.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "961ef250e50d7bfc00a039196627ad15401ec526",
+      "size": 3342,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/961ef250e50d7bfc00a039196627ad15401ec526"
+    },
+    {
+      "path": "src/connection/timer.h",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0016fd2f89ee418c81374fec39d7863fd577c432",
+      "size": 1301,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/0016fd2f89ee418c81374fec39d7863fd577c432"
+    },
+    {
+      "path": "src/console.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "736409bf701edef020aa61a7e20f1a0323b6228a",
+      "size": 21726,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/736409bf701edef020aa61a7e20f1a0323b6228a"
+    },
+    {
+      "path": "src/console.h",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "042cb947ddb64abb4a6fcc5ff6e6c3d5251a23d7",
+      "size": 126,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/042cb947ddb64abb4a6fcc5ff6e6c3d5251a23d7"
+    },
+    {
+      "path": "src/globals.h",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ac62e7610023dcc6e945ee48109aa341c213e736",
+      "size": 3020,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/ac62e7610023dcc6e945ee48109aa341c213e736"
+    },
+    {
+      "path": "src/hid.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2b2b539810fd25c7f7ee5461e1eae255f82a79ec",
+      "size": 7962,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/2b2b539810fd25c7f7ee5461e1eae255f82a79ec"
+    },
+    {
+      "path": "src/hid.h",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c9ee3c2da8696bba545ec28282b0403d55d30fde",
+      "size": 1333,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/c9ee3c2da8696bba545ec28282b0403d55d30fde"
+    },
+    {
+      "path": "src/main.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1a20616918ce1ee7c986a77afcafec4da798ff74",
+      "size": 4836,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/1a20616918ce1ee7c986a77afcafec4da798ff74"
+    },
+    {
+      "path": "src/parse_args.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3dbf4b55adf68b28aa82ed88f5c7e53eb86d39be",
+      "size": 2523,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/3dbf4b55adf68b28aa82ed88f5c7e53eb86d39be"
+    },
+    {
+      "path": "src/parse_args.h",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "36490d132375ef589fde6cadca792696a9827118",
+      "size": 1447,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/36490d132375ef589fde6cadca792696a9827118"
+    },
+    {
+      "path": "src/retained.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "523d3a635fe1594b65d0da29802e576c8b688cf5",
+      "size": 2425,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/523d3a635fe1594b65d0da29802e576c8b688cf5"
+    },
+    {
+      "path": "src/retained.h",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8689cf3516d9566b9e177720258d0e224e13a0a9",
+      "size": 2345,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/8689cf3516d9566b9e177720258d0e224e13a0a9"
+    },
+    {
+      "path": "src/sensor",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "a80435511012c810ed3bb82b3169ea1417206642",
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/trees/a80435511012c810ed3bb82b3169ea1417206642"
+    },
+    {
+      "path": "src/sensor/calibration.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e995df2af93002a15d394052efe468c910977b70",
+      "size": 25059,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/e995df2af93002a15d394052efe468c910977b70"
+    },
+    {
+      "path": "src/sensor/calibration.h",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a5c24c398808699e3657c43abc0e12bf04ebf9db",
+      "size": 2108,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/a5c24c398808699e3657c43abc0e12bf04ebf9db"
+    },
+    {
+      "path": "src/sensor/fusion",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "c9cac1b833d6d2f7463a6661e9d7a1f176fe800a",
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/trees/c9cac1b833d6d2f7463a6661e9d7a1f176fe800a"
+    },
+    {
+      "path": "src/sensor/fusion/fusion_none.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a4a8139674e28e7884347e1709aa5f5a9ae08f23",
+      "size": 1654,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/a4a8139674e28e7884347e1709aa5f5a9ae08f23"
+    },
+    {
+      "path": "src/sensor/fusion/fusion_none.h",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b6a4ee7afd741e794bc929a2fa22a7618c49589f",
+      "size": 780,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/b6a4ee7afd741e794bc929a2fa22a7618c49589f"
+    },
+    {
+      "path": "src/sensor/fusion/fusions.h",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "be82c6d66d5607a304ad12e145c47ed74730a177",
+      "size": 1591,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/be82c6d66d5607a304ad12e145c47ed74730a177"
+    },
+    {
+      "path": "src/sensor/fusion/vqf",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9b40aa9ada2ef6abe741ab8da3608f453236a04c",
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/trees/9b40aa9ada2ef6abe741ab8da3608f453236a04c"
+    },
+    {
+      "path": "src/sensor/fusion/vqf/vqf.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c6dd38e7945329bc48f847d9c98ab390ef03b1be",
+      "size": 4919,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/c6dd38e7945329bc48f847d9c98ab390ef03b1be"
+    },
+    {
+      "path": "src/sensor/fusion/vqf/vqf.h",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7867bacbb164cffe23505b09e8c075fa7d4a8efb",
+      "size": 1833,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/7867bacbb164cffe23505b09e8c075fa7d4a8efb"
+    },
+    {
+      "path": "src/sensor/imu",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "1ec857c47e3aa936556b32b513a74d0bb35b951e",
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/trees/1ec857c47e3aa936556b32b513a74d0bb35b951e"
+    },
+    {
+      "path": "src/sensor/imu/BMI270.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d91b1c7fa6e25527b3989f1c57d56c5990d34202",
+      "size": 17269,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/d91b1c7fa6e25527b3989f1c57d56c5990d34202"
+    },
+    {
+      "path": "src/sensor/imu/BMI270.h",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6ca019d2799a67b64bbfe38f0d8c1e09a6abe403",
+      "size": 2463,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/6ca019d2799a67b64bbfe38f0d8c1e09a6abe403"
+    },
+    {
+      "path": "src/sensor/imu/BMI270_firmware.h",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9c883c3e2d0fa112421c5fde8ee4be0961b9de13",
+      "size": 52679,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/9c883c3e2d0fa112421c5fde8ee4be0961b9de13"
+    },
+    {
+      "path": "src/sensor/imu/ICM42688.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f78b98eae093fc0c78de864d477e2034d8049d45",
+      "size": 12399,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/f78b98eae093fc0c78de864d477e2034d8049d45"
+    },
+    {
+      "path": "src/sensor/imu/ICM42688.h",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b0e1a782ab9cb87ee2e92f3a0501845b321f7785",
+      "size": 3760,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/b0e1a782ab9cb87ee2e92f3a0501845b321f7785"
+    },
+    {
+      "path": "src/sensor/imu/ICM45686.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "335edfdf65af3afcf72bbc101a0b97f4671b7ea2",
+      "size": 22965,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/335edfdf65af3afcf72bbc101a0b97f4671b7ea2"
+    },
+    {
+      "path": "src/sensor/imu/ICM45686.h",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bd5837f50102ccc0d2e7a684b18ca6217b1cb1ac",
+      "size": 7941,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/bd5837f50102ccc0d2e7a684b18ca6217b1cb1ac"
+    },
+    {
+      "path": "src/sensor/imu/ISM330BX.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4097f44dda3b26856ab0896f8f25c0241bd3d323",
+      "size": 1571,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/4097f44dda3b26856ab0896f8f25c0241bd3d323"
+    },
+    {
+      "path": "src/sensor/imu/ISM330BX.h",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9b98dfbb688475c60a142c579874af2c528161b1",
+      "size": 180,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/9b98dfbb688475c60a142c579874af2c528161b1"
+    },
+    {
+      "path": "src/sensor/imu/LSM6DSM.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "06d20a1839b87d9e3eb103c3a8a8198ff9ad2422",
+      "size": 10539,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/06d20a1839b87d9e3eb103c3a8a8198ff9ad2422"
+    },
+    {
+      "path": "src/sensor/imu/LSM6DSM.h",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b8ffc9515d25765278983ac50d092d435e39f28e",
+      "size": 2585,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/b8ffc9515d25765278983ac50d092d435e39f28e"
+    },
+    {
+      "path": "src/sensor/imu/LSM6DSO.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0c4fe9266f7206084981b227540daa7593cbaabf",
+      "size": 13285,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/0c4fe9266f7206084981b227540daa7593cbaabf"
+    },
+    {
+      "path": "src/sensor/imu/LSM6DSO.h",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ab0964b92a96cf9a9c4ec2cf4a5e42424cd884a6",
+      "size": 2973,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/ab0964b92a96cf9a9c4ec2cf4a5e42424cd884a6"
+    },
+    {
+      "path": "src/sensor/imu/LSM6DSV.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "01b7f22c4d1bf5be12aaa9fbf7c10078d42ff191",
+      "size": 15957,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/01b7f22c4d1bf5be12aaa9fbf7c10078d42ff191"
+    },
+    {
+      "path": "src/sensor/imu/LSM6DSV.h",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b45815cdb4d47abaaa06389b7c93d02c907d2f9e",
+      "size": 4199,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/b45815cdb4d47abaaa06389b7c93d02c907d2f9e"
+    },
+    {
+      "path": "src/sensor/interface.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "641467f4cae977c86429827d97ff90024fcb2491",
+      "size": 12699,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/641467f4cae977c86429827d97ff90024fcb2491"
+    },
+    {
+      "path": "src/sensor/interface.h",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2893802a2395ea154db748cab152a048c3091487",
+      "size": 3779,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/2893802a2395ea154db748cab152a048c3091487"
+    },
+    {
+      "path": "src/sensor/mag",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "92548e9ebc5f2cd4d16f3fec0d4aaa27975f312c",
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/trees/92548e9ebc5f2cd4d16f3fec0d4aaa27975f312c"
+    },
+    {
+      "path": "src/sensor/mag/AK09940.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "92c622157f230690de2bf6a34d225b5d389ab33f",
+      "size": 3830,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/92c622157f230690de2bf6a34d225b5d389ab33f"
+    },
+    {
+      "path": "src/sensor/mag/AK09940.h",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2d55fbbb90a04bd4533503ec9e061b211fa33fab",
+      "size": 1424,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/2d55fbbb90a04bd4533503ec9e061b211fa33fab"
+    },
+    {
+      "path": "src/sensor/mag/BMM150.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "872727876945f80368b9b5d53286a90e39fc726e",
+      "size": 9212,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/872727876945f80368b9b5d53286a90e39fc726e"
+    },
+    {
+      "path": "src/sensor/mag/BMM150.h",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2370dd89ce51fcd3af91de32d6c3c708335ef456",
+      "size": 1081,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/2370dd89ce51fcd3af91de32d6c3c708335ef456"
+    },
+    {
+      "path": "src/sensor/mag/BMM350.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6df932d3bdc6aac04c91e2d6d116ebc0c03c8468",
+      "size": 6687,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/6df932d3bdc6aac04c91e2d6d116ebc0c03c8468"
+    },
+    {
+      "path": "src/sensor/mag/BMM350.h",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "135f89be343e2f2326bc2b65da37c67b41273bc2",
+      "size": 1251,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/135f89be343e2f2326bc2b65da37c67b41273bc2"
+    },
+    {
+      "path": "src/sensor/mag/IST8306.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7cc63265b97fd45741f3ba5c2dad2558132a6683",
+      "size": 3895,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/7cc63265b97fd45741f3ba5c2dad2558132a6683"
+    },
+    {
+      "path": "src/sensor/mag/IST8306.h",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6632e45b081a788be35caa15fac1976b4bac06ce",
+      "size": 1105,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/6632e45b081a788be35caa15fac1976b4bac06ce"
+    },
+    {
+      "path": "src/sensor/mag/IST8308.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a6ce72ec0e1ec18074ee34acb0206bf44c88c2ca",
+      "size": 4025,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/a6ce72ec0e1ec18074ee34acb0206bf44c88c2ca"
+    },
+    {
+      "path": "src/sensor/mag/IST8308.h",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "16b1ae59b70d41c4929c92dbd56b25140af3f81c",
+      "size": 449,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/16b1ae59b70d41c4929c92dbd56b25140af3f81c"
+    },
+    {
+      "path": "src/sensor/mag/LIS2MDL.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bfc5a3be0f67e9725ba520f2f00f0e07b1135f0a",
+      "size": 3380,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/bfc5a3be0f67e9725ba520f2f00f0e07b1135f0a"
+    },
+    {
+      "path": "src/sensor/mag/LIS2MDL.h",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "33153f8be7e9dd5ce71136b1c6baa08c1233ba13",
+      "size": 774,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/33153f8be7e9dd5ce71136b1c6baa08c1233ba13"
+    },
+    {
+      "path": "src/sensor/mag/LIS3MDL.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5f5ddfa4d1742f5fc31a7c0c5fcb2241a8914fd5",
+      "size": 4409,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/5f5ddfa4d1742f5fc31a7c0c5fcb2241a8914fd5"
+    },
+    {
+      "path": "src/sensor/mag/LIS3MDL.h",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7afacb282df4d1f255ec5ea608700fea8a67f3b9",
+      "size": 1302,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/7afacb282df4d1f255ec5ea608700fea8a67f3b9"
+    },
+    {
+      "path": "src/sensor/mag/MMC5983MA.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e9f626d1e84594ad4fcc264cb5c6e88f69af4cbb",
+      "size": 7487,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/e9f626d1e84594ad4fcc264cb5c6e88f69af4cbb"
+    },
+    {
+      "path": "src/sensor/mag/MMC5983MA.h",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5ee0afb385178e649edd997475cf1a9ba34a3c61",
+      "size": 1834,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/5ee0afb385178e649edd997475cf1a9ba34a3c61"
+    },
+    {
+      "path": "src/sensor/mag/QMC6309.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5ecf16c0028c8d0c049589f5c4e98cdd749e7da8",
+      "size": 4737,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/5ecf16c0028c8d0c049589f5c4e98cdd749e7da8"
+    },
+    {
+      "path": "src/sensor/mag/QMC6309.h",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3dcd1995de61e8126bd3203ee7ded5f0fac931b9",
+      "size": 355,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/3dcd1995de61e8126bd3203ee7ded5f0fac931b9"
+    },
+    {
+      "path": "src/sensor/magneto",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "6d633d2855c1b9e1bda5a8cd8016b0e56f731cf2",
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/trees/6d633d2855c1b9e1bda5a8cd8016b0e56f731cf2"
+    },
+    {
+      "path": "src/sensor/magneto/magneto1_4.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5895f134b577f8673b2c143937ad1448d3350166",
+      "size": 8143,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/5895f134b577f8673b2c143937ad1448d3350166"
+    },
+    {
+      "path": "src/sensor/magneto/magneto1_4.h",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4c7397da319eff98ec0cd087be3803dcd644e2dd",
+      "size": 207,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/4c7397da319eff98ec0cd087be3803dcd644e2dd"
+    },
+    {
+      "path": "src/sensor/magneto/mymathlib_matrix.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d5f3266891790eb0e5b5dd71e051e8e10a8f93bc",
+      "size": 109915,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/d5f3266891790eb0e5b5dd71e051e8e10a8f93bc"
+    },
+    {
+      "path": "src/sensor/magneto/mymathlib_matrix.h",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "801a3cab19ed8728f94eb6141914a46affb14064",
+      "size": 3531,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/801a3cab19ed8728f94eb6141914a46affb14064"
+    },
+    {
+      "path": "src/sensor/scan.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5afcfe2ec5cbac9bc139f174b494a5624606457b",
+      "size": 4919,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/5afcfe2ec5cbac9bc139f174b494a5624606457b"
+    },
+    {
+      "path": "src/sensor/scan.h",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9f25ebc1871fe95cfb7e4e089aedce1cb8fcd784",
+      "size": 1419,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/9f25ebc1871fe95cfb7e4e089aedce1cb8fcd784"
+    },
+    {
+      "path": "src/sensor/scan_ext.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "33ee9e3e8f55d59332c04d718dba2d96d62f0c7e",
+      "size": 4331,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/33ee9e3e8f55d59332c04d718dba2d96d62f0c7e"
+    },
+    {
+      "path": "src/sensor/scan_ext.h",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "637ac0eab4507067a515f392151314bea3eefe9b",
+      "size": 1446,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/637ac0eab4507067a515f392151314bea3eefe9b"
+    },
+    {
+      "path": "src/sensor/scan_spi.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fddc39547d7f32c1626f75dc9acca172561d1ff8",
+      "size": 3373,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/fddc39547d7f32c1626f75dc9acca172561d1ff8"
+    },
+    {
+      "path": "src/sensor/scan_spi.h",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a9f66dd91363489ed5c51262d15b521a05911a96",
+      "size": 1397,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/a9f66dd91363489ed5c51262d15b521a05911a96"
+    },
+    {
+      "path": "src/sensor/sensor.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "23b472d2189c0486bc89100958f9387e12aaec0e",
+      "size": 42632,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/23b472d2189c0486bc89100958f9387e12aaec0e"
+    },
+    {
+      "path": "src/sensor/sensor.h",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d2e4a1c6b136a86206c3f7be452127202f684a20",
+      "size": 4803,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/d2e4a1c6b136a86206c3f7be452127202f684a20"
+    },
+    {
+      "path": "src/sensor/sensor_none.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b9e929c89f7411b481f5aa4bc4b93e435139864a",
+      "size": 4875,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/b9e929c89f7411b481f5aa4bc4b93e435139864a"
+    },
+    {
+      "path": "src/sensor/sensor_none.h",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3726cfe9e423a49c1a970f8caafe705492ca0e53",
+      "size": 2313,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/3726cfe9e423a49c1a970f8caafe705492ca0e53"
+    },
+    {
+      "path": "src/sensor/sensors.h",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2dafbc538694de0d076fcd7a10223e37f4a7d98b",
+      "size": 6897,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/2dafbc538694de0d076fcd7a10223e37f4a7d98b"
+    },
+    {
+      "path": "src/sensor/sensors_enum.h",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6b241f53bd458d4a3c753a533e93bb949854700a",
+      "size": 4154,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/6b241f53bd458d4a3c753a533e93bb949854700a"
+    },
+    {
+      "path": "src/system",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "6e76feff70a8a407ac0673bbc1d952c6703d6b4d",
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/trees/6e76feff70a8a407ac0673bbc1d952c6703d6b4d"
+    },
+    {
+      "path": "src/system/battery.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4c79c851f2eda851bb3175ed26a959df148c2c44",
+      "size": 7685,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/4c79c851f2eda851bb3175ed26a959df148c2c44"
+    },
+    {
+      "path": "src/system/battery.h",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b68fb22721adfb0761407ea1ee27bd71ebda18be",
+      "size": 1475,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/b68fb22721adfb0761407ea1ee27bd71ebda18be"
+    },
+    {
+      "path": "src/system/battery_tracker.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5402e66a03f62a62e5916ce974b9c137dbf164c7",
+      "size": 16169,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/5402e66a03f62a62e5916ce974b9c137dbf164c7"
+    },
+    {
+      "path": "src/system/battery_tracker.h",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d28736ef8a889c7145a05d3497a588fec5011168",
+      "size": 1008,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/d28736ef8a889c7145a05d3497a588fec5011168"
+    },
+    {
+      "path": "src/system/led.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0c8a440fe064e76ca56ab8a2d53e668e4e81a9c1",
+      "size": 14868,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/0c8a440fe064e76ca56ab8a2d53e668e4e81a9c1"
+    },
+    {
+      "path": "src/system/led.h",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "702d0b0fc76a5227246c80aaa5336dca607b109a",
+      "size": 2834,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/702d0b0fc76a5227246c80aaa5336dca607b109a"
+    },
+    {
+      "path": "src/system/power.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ab5de9036cd79cf6daf25c0c8ea389911a86dd61",
+      "size": 21721,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/ab5de9036cd79cf6daf25c0c8ea389911a86dd61"
+    },
+    {
+      "path": "src/system/power.h",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7c75d9547f55ecf64c6a8609b90990d85bcc5338",
+      "size": 353,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/7c75d9547f55ecf64c6a8609b90990d85bcc5338"
+    },
+    {
+      "path": "src/system/rtt_console.h",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0fa13f3b8a6d56eab6e0c2ed54dbf35be8653dc4",
+      "size": 377,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/0fa13f3b8a6d56eab6e0c2ed54dbf35be8653dc4"
+    },
+    {
+      "path": "src/system/status.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9c2b737b5641cd31d2a6cfde5a18086e1e810222",
+      "size": 2764,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/9c2b737b5641cd31d2a6cfde5a18086e1e810222"
+    },
+    {
+      "path": "src/system/status.h",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "765557c88acd863a11167d0566e292e90580dd96",
+      "size": 478,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/765557c88acd863a11167d0566e292e90580dd96"
+    },
+    {
+      "path": "src/system/system.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9f52cfa91dbf5ac8d755d30871ee58e2433b377b",
+      "size": 15872,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/9f52cfa91dbf5ac8d755d30871ee58e2433b377b"
+    },
+    {
+      "path": "src/system/system.h",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e50a0812a1dba3f3a239be4ade35b56bf779bae5",
+      "size": 992,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/e50a0812a1dba3f3a239be4ade35b56bf779bae5"
+    },
+    {
+      "path": "src/thread_priority.h",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2aba15c95735c74695b2328bb5ae0fb8bb3ddac0",
+      "size": 786,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/2aba15c95735c74695b2328bb5ae0fb8bb3ddac0"
+    },
+    {
+      "path": "src/usb.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "40772f8eaf305db1a8421b32b6dbac300410dc32",
+      "size": 1973,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/40772f8eaf305db1a8421b32b6dbac300410dc32"
+    },
+    {
+      "path": "src/util.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "509302e0090d7c4b996812250df8290c117fe877",
+      "size": 4921,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/509302e0090d7c4b996812250df8290c117fe877"
+    },
+    {
+      "path": "src/util.h",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cb88ee4f613125232f0adb08d7a2239b7b5a6708",
+      "size": 2859,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/cb88ee4f613125232f0adb08d7a2239b7b5a6708"
+    },
+    {
+      "path": "sysbuild.cmake",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c524a7f17505cbd067c983783a8ed40d4385e65c",
+      "size": 1268,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/c524a7f17505cbd067c983783a8ed40d4385e65c"
+    },
+    {
+      "path": "vqf-c",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "af5baf5f581a460a1c74bd23953a252692a83c45",
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/trees/af5baf5f581a460a1c74bd23953a252692a83c45"
+    },
+    {
+      "path": "vqf-c/LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "52887fba39c7f5a51d70e347127a2e7167a3c89b",
+      "size": 1068,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/52887fba39c7f5a51d70e347127a2e7167a3c89b"
+    },
+    {
+      "path": "vqf-c/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bf9bfd02ddd3bd49d0e23fa3a34efba3789a8f87",
+      "size": 2564,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/bf9bfd02ddd3bd49d0e23fa3a34efba3789a8f87"
+    },
+    {
+      "path": "vqf-c/src",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7ef5e616e252268d671366c756c19aa52c7c9726",
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/trees/7ef5e616e252268d671366c756c19aa52c7c9726"
+    },
+    {
+      "path": "vqf-c/src/vqf.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a8ac5ddcc6abacefca46c538661ac08fca6793b6",
+      "size": 39110,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/a8ac5ddcc6abacefca46c538661ac08fca6793b6"
+    },
+    {
+      "path": "vqf-c/src/vqf.h",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8dcff6d81bcc917c18b26c9b499c8d7bb339e09e",
+      "size": 34450,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/8dcff6d81bcc917c18b26c9b499c8d7bb339e09e"
+    },
+    {
+      "path": "west.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "98a74d272ec5d187e075d2ab0a7517d83cee33ba",
+      "size": 198,
+      "url": "https://api.github.com/repos/SlimeVR/SlimeVR-Tracker-nRF/git/blobs/98a74d272ec5d187e075d2ab0a7517d83cee33ba"
+    }
+  ],
+  "truncated": false
+}

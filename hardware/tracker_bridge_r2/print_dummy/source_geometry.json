@@ -1,0 +1,369 @@
+{
+  "board_revision": "Tracker Bridge R2 / physical-fit prototype",
+  "units": "mm",
+  "outline": [
+    [
+      1,
+      0
+    ],
+    [
+      39,
+      0
+    ],
+    [
+      40,
+      1
+    ],
+    [
+      40,
+      28
+    ],
+    [
+      39,
+      29
+    ],
+    [
+      22,
+      29
+    ],
+    [
+      21,
+      28
+    ],
+    [
+      21,
+      20.8
+    ],
+    [
+      20,
+      19.8
+    ],
+    [
+      1,
+      19.8
+    ],
+    [
+      0,
+      18.8
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "thickness": 1.6,
+  "holes": [
+    {
+      "x": 21.5,
+      "y": 14.54,
+      "diameter": 0.3,
+      "kind": "via"
+    },
+    {
+      "x": 3.38,
+      "y": 2.88,
+      "diameter": 1.0,
+      "kind": "component"
+    },
+    {
+      "x": 3.38,
+      "y": 5.42,
+      "diameter": 1.0,
+      "kind": "component"
+    },
+    {
+      "x": 3.38,
+      "y": 7.96,
+      "diameter": 1.0,
+      "kind": "component"
+    },
+    {
+      "x": 3.38,
+      "y": 10.5,
+      "diameter": 1.0,
+      "kind": "component"
+    },
+    {
+      "x": 3.38,
+      "y": 13.04,
+      "diameter": 1.0,
+      "kind": "component"
+    },
+    {
+      "x": 3.38,
+      "y": 15.58,
+      "diameter": 1.0,
+      "kind": "component"
+    },
+    {
+      "x": 3.38,
+      "y": 18.12,
+      "diameter": 1.0,
+      "kind": "component"
+    },
+    {
+      "x": 18.62,
+      "y": 2.88,
+      "diameter": 1.0,
+      "kind": "component"
+    },
+    {
+      "x": 18.62,
+      "y": 5.42,
+      "diameter": 1.0,
+      "kind": "component"
+    },
+    {
+      "x": 18.62,
+      "y": 7.96,
+      "diameter": 1.0,
+      "kind": "component"
+    },
+    {
+      "x": 18.62,
+      "y": 10.5,
+      "diameter": 1.0,
+      "kind": "component"
+    },
+    {
+      "x": 18.62,
+      "y": 13.04,
+      "diameter": 1.0,
+      "kind": "component"
+    },
+    {
+      "x": 18.62,
+      "y": 15.58,
+      "diameter": 1.0,
+      "kind": "component"
+    },
+    {
+      "x": 18.62,
+      "y": 18.12,
+      "diameter": 1.0,
+      "kind": "component"
+    },
+    {
+      "x": 22.7,
+      "y": 23.0,
+      "diameter": 1.0,
+      "kind": "component"
+    },
+    {
+      "x": 25.0,
+      "y": 2.34,
+      "diameter": 1.0,
+      "kind": "component"
+    },
+    {
+      "x": 25.0,
+      "y": 4.88,
+      "diameter": 1.0,
+      "kind": "component"
+    },
+    {
+      "x": 25.0,
+      "y": 7.42,
+      "diameter": 1.0,
+      "kind": "component"
+    },
+    {
+      "x": 25.0,
+      "y": 9.96,
+      "diameter": 1.0,
+      "kind": "component"
+    },
+    {
+      "x": 25.0,
+      "y": 12.5,
+      "diameter": 1.0,
+      "kind": "component"
+    },
+    {
+      "x": 25.0,
+      "y": 15.04,
+      "diameter": 1.0,
+      "kind": "component"
+    },
+    {
+      "x": 25.0,
+      "y": 17.58,
+      "diameter": 1.0,
+      "kind": "component"
+    },
+    {
+      "x": 27.3,
+      "y": 25.0,
+      "diameter": 1.0,
+      "kind": "component"
+    },
+    {
+      "x": 29.84,
+      "y": 25.0,
+      "diameter": 1.0,
+      "kind": "component"
+    },
+    {
+      "x": 34.5,
+      "y": 25.0,
+      "diameter": 1.0,
+      "kind": "component"
+    },
+    {
+      "x": 35.16,
+      "y": 4.88,
+      "diameter": 1.0,
+      "kind": "component"
+    },
+    {
+      "x": 35.16,
+      "y": 7.42,
+      "diameter": 1.0,
+      "kind": "component"
+    },
+    {
+      "x": 35.16,
+      "y": 9.96,
+      "diameter": 1.0,
+      "kind": "component"
+    },
+    {
+      "x": 35.16,
+      "y": 12.5,
+      "diameter": 1.0,
+      "kind": "component"
+    },
+    {
+      "x": 35.16,
+      "y": 15.04,
+      "diameter": 1.0,
+      "kind": "component"
+    },
+    {
+      "x": 37.04,
+      "y": 25.0,
+      "diameter": 1.0,
+      "kind": "component"
+    },
+    {
+      "x": 38.0,
+      "y": 11.5,
+      "diameter": 1.0,
+      "kind": "component"
+    }
+  ],
+  "variants": {
+    "nominal": {
+      "component_hole_diameter": 1.0,
+      "include_via": true
+    },
+    "fdm_holes_1p3": {
+      "component_hole_diameter": 1.3,
+      "include_via": false
+    },
+    "imu_10p16": {
+      "component_hole_diameter": 1.3,
+      "include_via": false,
+      "outline": [
+        [
+          0,
+          0
+        ],
+        [
+          13,
+          0
+        ],
+        [
+          13,
+          18
+        ],
+        [
+          0,
+          18
+        ]
+      ],
+      "holes": [
+        {
+          "x": 1.42,
+          "y": 1.38,
+          "diameter": 1,
+          "kind": "component"
+        },
+        {
+          "x": 1.42,
+          "y": 3.92,
+          "diameter": 1,
+          "kind": "component"
+        },
+        {
+          "x": 1.42,
+          "y": 6.46,
+          "diameter": 1,
+          "kind": "component"
+        },
+        {
+          "x": 1.42,
+          "y": 9.0,
+          "diameter": 1,
+          "kind": "component"
+        },
+        {
+          "x": 1.42,
+          "y": 11.54,
+          "diameter": 1,
+          "kind": "component"
+        },
+        {
+          "x": 1.42,
+          "y": 14.08,
+          "diameter": 1,
+          "kind": "component"
+        },
+        {
+          "x": 1.42,
+          "y": 16.62,
+          "diameter": 1,
+          "kind": "component"
+        },
+        {
+          "x": 11.58,
+          "y": 3.92,
+          "diameter": 1,
+          "kind": "component"
+        },
+        {
+          "x": 11.58,
+          "y": 6.46,
+          "diameter": 1,
+          "kind": "component"
+        },
+        {
+          "x": 11.58,
+          "y": 9.0,
+          "diameter": 1,
+          "kind": "component"
+        },
+        {
+          "x": 11.58,
+          "y": 11.54,
+          "diameter": 1,
+          "kind": "component"
+        },
+        {
+          "x": 11.58,
+          "y": 14.08,
+          "diameter": 1,
+          "kind": "component"
+        }
+      ],
+      "filename": "imu_fit_10p16mm.stl"
+    }
+  },
+  "source_sha256": {
+    "manufacturing/gerbers/tracker_bridge_r2-PTH.drl": "7ae99e161f43455a0f1629e6f6f43ef3cdff26b5d4e74a0e084786110b046457",
+    "manufacturing/gerbers/tracker_bridge_r2-Edge_Cuts.gm1": "dda63f32c67c23ddf98f5242e26776f7e7fb3a3a5f36d2ee02ce7f4cf9b9c776",
+    "design/layout_manifest.json": "fd570fcd5391706e85891be3ac2b7fc9aae8b38f616ce26b065d17129b1494ef",
+    "design/tracker_bridge_r2.kicad_pcb": "2596b788350c29b5b22fbd7200dbe9d4c30712df7d8f5529931262d31091d1a9"
+  },
+  "source_checks": "PASS: manufacturing drill/outline agree with manifest. XIAO holes and PCB outline unchanged from physically fitted R1. IMU 10.16 mm is a photo/user-measurement candidate, not a certified drawing."
+}

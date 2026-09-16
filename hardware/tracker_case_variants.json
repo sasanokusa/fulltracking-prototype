@@ -1,0 +1,7 @@
+{
+  "main": "tracker_case_v4_3_main",
+  "forks": [
+    "tracker_case_v4_3_fork_roundness"
+  ],
+  "notes": "MAIN removes only lid pillar and updates revision mark. Roundness changes remain in FORK; fork body and lid must be paired."
+}

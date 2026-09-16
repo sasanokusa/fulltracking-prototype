@@ -1,0 +1,3 @@
+Code executed successfully: Info: Saved as "tracker_case_compact_r3.blend"
+CASE BUILD COMPLETE: /Users/ryoike/Documents/fulltracking_prototype/hardware/tracker_case_r3
+Exported 122 assembly meshes in millimetres

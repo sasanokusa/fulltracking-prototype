@@ -1,0 +1,105 @@
+{
+  "result": "PASS",
+  "reference": "User wiring PDF + Seeed header numbering",
+  "checked_nets": {
+    "/+3V3": [
+      [
+        "J1",
+        "1"
+      ],
+      [
+        "U1",
+        "12"
+      ]
+    ],
+    "/GND": [
+      [
+        "J1",
+        "2"
+      ],
+      [
+        "J3",
+        "2"
+      ],
+      [
+        "U1",
+        "13"
+      ]
+    ],
+    "/SPI_MOSI": [
+      [
+        "J1",
+        "4"
+      ],
+      [
+        "U1",
+        "11"
+      ]
+    ],
+    "/SPI_MISO": [
+      [
+        "J1",
+        "6"
+      ],
+      [
+        "U1",
+        "10"
+      ]
+    ],
+    "/SPI_SCK": [
+      [
+        "J1",
+        "3"
+      ],
+      [
+        "U1",
+        "9"
+      ]
+    ],
+    "/SPI_CS": [
+      [
+        "J1",
+        "5"
+      ],
+      [
+        "U1",
+        "8"
+      ]
+    ],
+    "/IMU_INT1": [
+      [
+        "J4",
+        "3"
+      ],
+      [
+        "TP2",
+        "1"
+      ],
+      [
+        "U1",
+        "2"
+      ]
+    ],
+    "/BAT_PLUS": [
+      [
+        "J2",
+        "1"
+      ],
+      [
+        "TP1",
+        "1"
+      ]
+    ],
+    "/BAT_MINUS": [
+      [
+        "J2",
+        "2"
+      ],
+      [
+        "J3",
+        "1"
+      ]
+    ]
+  },
+  "scope": "Passive board only. External module operation, battery and firmware not bench tested."
+}

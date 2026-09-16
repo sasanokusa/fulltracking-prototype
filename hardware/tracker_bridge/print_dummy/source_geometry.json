@@ -1,0 +1,236 @@
+{
+  "board_revision": "Tracker Bridge R1",
+  "units": "mm",
+  "outline": [
+    [
+      1,
+      0
+    ],
+    [
+      39,
+      0
+    ],
+    [
+      40,
+      1
+    ],
+    [
+      40,
+      28
+    ],
+    [
+      39,
+      29
+    ],
+    [
+      22,
+      29
+    ],
+    [
+      21,
+      28
+    ],
+    [
+      21,
+      20.8
+    ],
+    [
+      20,
+      19.8
+    ],
+    [
+      1,
+      19.8
+    ],
+    [
+      0,
+      18.8
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "thickness": 1.6,
+  "holes": [
+    {
+      "x": 21.5,
+      "y": 14.54,
+      "diameter": 0.3,
+      "kind": "via"
+    },
+    {
+      "x": 3.38,
+      "y": 2.88,
+      "diameter": 1.0,
+      "kind": "component"
+    },
+    {
+      "x": 3.38,
+      "y": 5.42,
+      "diameter": 1.0,
+      "kind": "component"
+    },
+    {
+      "x": 3.38,
+      "y": 7.96,
+      "diameter": 1.0,
+      "kind": "component"
+    },
+    {
+      "x": 3.38,
+      "y": 10.5,
+      "diameter": 1.0,
+      "kind": "component"
+    },
+    {
+      "x": 3.38,
+      "y": 13.04,
+      "diameter": 1.0,
+      "kind": "component"
+    },
+    {
+      "x": 3.38,
+      "y": 15.58,
+      "diameter": 1.0,
+      "kind": "component"
+    },
+    {
+      "x": 3.38,
+      "y": 18.12,
+      "diameter": 1.0,
+      "kind": "component"
+    },
+    {
+      "x": 18.62,
+      "y": 2.88,
+      "diameter": 1.0,
+      "kind": "component"
+    },
+    {
+      "x": 18.62,
+      "y": 5.42,
+      "diameter": 1.0,
+      "kind": "component"
+    },
+    {
+      "x": 18.62,
+      "y": 7.96,
+      "diameter": 1.0,
+      "kind": "component"
+    },
+    {
+      "x": 18.62,
+      "y": 10.5,
+      "diameter": 1.0,
+      "kind": "component"
+    },
+    {
+      "x": 18.62,
+      "y": 13.04,
+      "diameter": 1.0,
+      "kind": "component"
+    },
+    {
+      "x": 18.62,
+      "y": 15.58,
+      "diameter": 1.0,
+      "kind": "component"
+    },
+    {
+      "x": 18.62,
+      "y": 18.12,
+      "diameter": 1.0,
+      "kind": "component"
+    },
+    {
+      "x": 22.7,
+      "y": 23.0,
+      "diameter": 1.0,
+      "kind": "component"
+    },
+    {
+      "x": 25.0,
+      "y": 4.88,
+      "diameter": 1.0,
+      "kind": "component"
+    },
+    {
+      "x": 25.0,
+      "y": 7.42,
+      "diameter": 1.0,
+      "kind": "component"
+    },
+    {
+      "x": 25.0,
+      "y": 9.96,
+      "diameter": 1.0,
+      "kind": "component"
+    },
+    {
+      "x": 25.0,
+      "y": 12.5,
+      "diameter": 1.0,
+      "kind": "component"
+    },
+    {
+      "x": 25.0,
+      "y": 15.04,
+      "diameter": 1.0,
+      "kind": "component"
+    },
+    {
+      "x": 25.0,
+      "y": 17.58,
+      "diameter": 1.0,
+      "kind": "component"
+    },
+    {
+      "x": 27.3,
+      "y": 25.0,
+      "diameter": 1.0,
+      "kind": "component"
+    },
+    {
+      "x": 29.84,
+      "y": 25.0,
+      "diameter": 1.0,
+      "kind": "component"
+    },
+    {
+      "x": 34.5,
+      "y": 25.0,
+      "diameter": 1.0,
+      "kind": "component"
+    },
+    {
+      "x": 37.04,
+      "y": 25.0,
+      "diameter": 1.0,
+      "kind": "component"
+    },
+    {
+      "x": 38.0,
+      "y": 11.5,
+      "diameter": 1.0,
+      "kind": "component"
+    }
+  ],
+  "variants": {
+    "nominal": {
+      "component_hole_diameter": 1.0,
+      "include_via": true
+    },
+    "fdm_holes_1p3": {
+      "component_hole_diameter": 1.3,
+      "include_via": false
+    }
+  },
+  "source_sha256": {
+    "manufacturing/gerbers/tracker_bridge_r1-PTH.drl": "05a25d93ca3c01cdc661a62e48906519dc676346a3b416264b0a8bf3b1def1b4",
+    "manufacturing/gerbers/tracker_bridge_r1-Edge_Cuts.gm1": "897111dfa21fa36a75df1e3ea48cd2d4402c62a84877b3056b550c14c306fd11",
+    "design/layout_manifest.json": "70ccc58eb376872e2114d98c0fdbebb51b7b57cd426275ab881e15c520e9aaa9",
+    "design/tracker_bridge_r1.kicad_pcb": "1a7bf91f9a35e8d100cb2074bb14c75f0a107eb22efa73b5b542fc4f9d795f53"
+  },
+  "source_checks": "Outline matches manufacturing Gerber; component hole centers match manifest and manufacturing drill. Gerber/Excellon origin: (50,50) mm; Y reflected to board coordinates."
+}

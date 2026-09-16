@@ -1,0 +1,70 @@
+{
+  "revision": "Compact R2",
+  "units": "mm",
+  "body_bounds": [
+    -1.85,
+    44.15,
+    -4.5,
+    34.5
+  ],
+  "body_height": 17.5,
+  "wall": 1.5,
+  "floor": 1.2,
+  "lid_thickness": 1.3,
+  "lid_fit_clearance_per_side": 0.3,
+  "pcb_thickness": 1.6,
+  "pcb_bottom": 8.8,
+  "pcb_side_clearance": 0.3,
+  "pcb_top_clearance": 0.25,
+  "solder_protrusion_max": 1.2,
+  "header_standoff": 2.5,
+  "deck_bottom": 6.3,
+  "deck_thickness": 0.8,
+  "deck_top_clearance": 0.2,
+  "battery_bounds": [
+    17.1,
+    42.1,
+    -2.5,
+    32.5,
+    1.5,
+    5.5
+  ],
+  "battery_pocket_bounds": [
+    16.6,
+    42.65,
+    -3,
+    33
+  ],
+  "battery_top_clearance": 0.8,
+  "strap_width_max": 25.0,
+  "strap_slot_width": 26.5,
+  "strap_slot_gap": 3.2,
+  "fastener": "M2 x 16 socket cap screw + M2 hex nut, four each",
+  "screw_clearance_diameter": 2.5,
+  "head_recess_diameter": 4.4,
+  "nut_pocket_across_flats": 4.4,
+  "switch": "C&K JS102011CQN (SPDT, use common and one throw)",
+  "switch_body_nominal": [
+    8.5,
+    3.5,
+    3.5
+  ],
+  "switch_body_bounds": [
+    2,
+    10.5,
+    29.2,
+    32.7,
+    11,
+    14.5
+  ],
+  "switch_clearance_per_side": 0.3,
+  "led_window_center": [
+    17,
+    2.3
+  ],
+  "led_window_size": 5.4,
+  "usb_opening_width": 14.0,
+  "usb_opening_bottom": 12.2,
+  "note": "Dimension record; edit build_case.py for geometry changes. Physical assembly not yet verified. Nominal main shell 46 x 39 x 18.8 mm; ears and screw lobes included 58 x 39.9 x 18.8 mm; switch projection reaches total Y 40.2 mm.",
+  "pcb_left_clearance": 0.35
+}

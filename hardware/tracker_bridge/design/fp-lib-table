@@ -1,0 +1,1 @@
+(fp_lib_table (lib (name "TrackerBridge")(type "KiCad")(uri "${KIPRJMOD}/TrackerBridge.pretty")(options "")(descr "Project connector footprints")))

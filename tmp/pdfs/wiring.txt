@@ -1,0 +1,18 @@
+                                                                             W1
+                                                         7x        28 AWG (0.09 mm²)       0.05 m
+                       XIAO                                                                                                    IMU
+Seeed XIAO nRF52840 castellated pads / 2.54mm 7-pin      XIAO:1:3V3          RD:+3V3       IMU:1:3V3    LSM6DSR breakout Shironekoya / 13x18x1mm 7-pin
+             3V3                        1                                                                        1                         3V3
+                                                         XIAO:2:GND           BK:GND       IMU:2:GND
+            GND                         2                                                                        2                         GND
+                                                      XIAO:3:D10 (P1.15)   GN:MOSI / SDI   IMU:3:SDA
+         D10 (P1.15)                    3                                                                        3                         SDA
+                                                      XIAO:4:D9 (P1.14)    BU:MISO / SDO   IMU:4:SDO
+         D9 (P1.14)                     4                                                                        4                         SDO
+                                                      XIAO:5:D8 (P1.13)    YE:SCK / SPC    IMU:5:SCL
+         D8 (P1.13)                     5                                                                        5                         SCL
+                                                      XIAO:6:D7 (P1.12)       VT:nCS       IMU:6:CS
+         D7 (P1.12)                     6                                                                        6                         CS
+         D1 (P0.03)                     7             XIAO:7:D1 (P0.03)      WH:INT1       IMU:7:INT1            7                         INT1
+        MCU (nRF52840). 3V3 out = 3.3V rail.                                                                         VDD 3.3V. SPI 4-wire mode.
+

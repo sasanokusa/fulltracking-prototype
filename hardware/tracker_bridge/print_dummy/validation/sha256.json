@@ -1,0 +1,12 @@
+{
+  "README.md": "b1a5726f1102f2be9faa29098555e576dd4ce1ebf196672ebfd43df67aba5d1d",
+  "source_geometry.json": "01b5669a975084182ca3406660d1da2208ec93a08e60cf5a9549dab4050a60cb",
+  "build_dummy.py": "74632e9f694150db2fa3373b3520a78d150ef984e75f5663ee3d4bf6054460aa",
+  "validate_dummy.py": "d42f0f979cb62d901945c8298d9c213641b7dfbaee9b1c8ddc2c10cf26550e68",
+  "tracker_bridge_r1_dummy.blend": "91da7d550b78be8046d9c5300415a08459b14bc00491817b05aeea9e7b243b1a",
+  "preview/dummy_board.png": "557fd69202ef58076fcf21a098449bfdf92c0c9f05dd03d5c2c2299fe8274c6b",
+  "validation/stl_report.json": "b3a857cb14e6638f4c34c830f74d67fdc1e5aa3e3c3c01562f19b275edddefbc",
+  "validation/mcp_build_result.txt": "8e8060fe873d51e83cf00d56468b388249b03287566b8878d2723d7b0d83ce7c",
+  "tracker_bridge_r1_dummy_nominal.stl": "6a0e3e2e62f4b604b6859f8f481283a5121222d7a29039e9cd22841b161a2541",
+  "tracker_bridge_r1_dummy_fdm_holes_1p3.stl": "54e411f09bca1d104db974db542b98fdd9cfb7cd5f624e314a70d5dd124c2ff3"
+}

@@ -1,0 +1,110 @@
+(footprint "J3_Switch_wire_1x02"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 1.27 -2.4 0)
+		(layer "F.SilkS")
+		(uuid "329b44c5-4f18-489b-86fc-03533e7a6c8e")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.13)
+			)
+		)
+	)
+	(property "Value" "Switch_wire_1x02"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "306024c3-e140-438a-b723-c9d3ab01008a")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6cdba55b-6692-45c7-bf67-e8000ab1703f")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6edfb72e-5d9f-4a84-8b72-d286dbd5eb29")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.35 -1.35)
+		(end 3.89 -1.35)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "7f5424b7-02d3-493e-8804-b4e88f6235cd")
+	)
+	(fp_line
+		(start -1.35 1.35)
+		(end -1.35 -1.35)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "730e3a63-9210-4e4d-97ab-f63426d58ec5")
+	)
+	(fp_line
+		(start 3.89 -1.35)
+		(end 3.89 1.35)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "1bd561a7-5077-4c1c-a513-e5d3b2e1f169")
+	)
+	(fp_line
+		(start 3.89 1.35)
+		(end -1.35 1.35)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "76048a55-5bfd-49f6-9c0d-cc2351e7688c")
+	)
+	(pad "1" thru_hole rect
+		(at 0 0)
+		(size 2.2 2.2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "0fa98bfa-5c99-4c12-9c9d-beb7a9c38470")
+	)
+	(pad "2" thru_hole circle
+		(at 2.539999 0)
+		(size 2.2 2.2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "ffe86980-9874-4c25-bdb4-0198756af2ef")
+	)
+	(embedded_fonts no)
+)

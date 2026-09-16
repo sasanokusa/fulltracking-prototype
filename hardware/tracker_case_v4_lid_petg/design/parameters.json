@@ -1,0 +1,53 @@
+{
+  "revision": "V4.1 PETG lid-only replacement",
+  "units": "mm",
+  "compatible_body": "Unmodified V4 Case_body",
+  "roof_thickness": 2.0,
+  "original_roof_thickness": 1.3,
+  "closed_height": 19.5,
+  "rim_thickness": 1.4,
+  "rim_outer_bounds": [
+    -0.05,
+    42.35,
+    -2.7,
+    36.7
+  ],
+  "screw_centres": [
+    [
+      -3.7,
+      -0.9
+    ],
+    [
+      46,
+      -0.9
+    ],
+    [
+      -3.7,
+      36.2
+    ],
+    [
+      46,
+      36.2
+    ]
+  ],
+  "screw_head_seat_z": 16.3,
+  "spring_thickness_xy": 1.6,
+  "spring_thickness_z": 2.0,
+  "spring_root_radius": 1.2,
+  "nominal_spring_load_span": 15.0,
+  "spring_roof_gap": 0.65,
+  "finger_pad_stop_gap": 1.0,
+  "latch_tip_width_y": 2.4,
+  "latch_tip_flat_height": 0.6,
+  "nominal_window_overlap": 0.4,
+  "window_side_clearance": 0.3,
+  "window_top_clearance_at_outer_wall": 0.25,
+  "planned_outward_release_travel": 0.55,
+  "retention": "Two exterior planar flexures engage existing V4 side release windows",
+  "suggested_nozzle_mm": 0.4,
+  "suggested_layer_mm": 0.2,
+  "reported_failed_print_layer_mm": 0.08,
+  "reported_failure": "Latch root cracked",
+  "unchanged_objects_verified": 120,
+  "scope": "Geometry and kinematics only; PETG strength and repeated release require physical testing."
+}

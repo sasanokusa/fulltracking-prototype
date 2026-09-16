@@ -1,0 +1,9 @@
+{
+  "source": "https://cart.jlcpcb.com/jp/quote",
+  "checked_date": "2026-09-12",
+  "quote_type": "Public parameter quote without Gerber upload or login",
+  "settings": {"size_mm": [40,29], "layers": 2, "thickness_mm": 1.6, "color": "green", "surface": "LeadFree HASL", "copper_oz": 1, "deburring": true, "assembly": false, "destination": "Japan", "shipping": "OCS NEP"},
+  "quotes_usd": [{"quantity":5,"pcb":5.20,"shipping":4.47,"sum":9.67},{"quantity":10,"pcb":6.30,"shipping":4.47,"sum":10.77}],
+  "exchange_rate_assumption_jpy_per_usd": 160,
+  "notes": "Taxes, payment fees, component shipping and post-Gerber review adjustments not confirmed. Header/wire/switch allowance of JPY150-300 per tracker is an estimate, not a retailer quote."
+}

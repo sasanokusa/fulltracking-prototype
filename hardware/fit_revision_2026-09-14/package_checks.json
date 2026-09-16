@@ -1,0 +1,7 @@
+{
+  "quick_fit_zip": "tracker_quick_fit_2026-09-14.zip",
+  "full_zip": "tracker_revision_r2_r3_2026-09-14.zip",
+  "stl_geometry": "PASS",
+  "kicad_drc_erc": "0 errors / 0 warnings",
+  "physical_fit": "PENDING: 10.16 mm IMU candidate, 38 mm battery, latch feel"
+}

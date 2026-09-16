@@ -1,0 +1,268 @@
+[
+  {
+    "id": "01_body_inside",
+    "title": "本体：内側全体",
+    "file": "01_body_inside.png",
+    "camera": [
+      81,
+      -91,
+      144
+    ],
+    "target": [
+      21.2,
+      17,
+      6.5
+    ],
+    "span_mm": 79,
+    "group": "body",
+    "description": "電池の収納部、中央の仕切り、仕切り板の支持柱、USB開口、奥のスイッチ受けを確認できます。",
+    "sha256": "440e38becf360882ff649193dacc7e2e5b60adaba26de09c06ca546ff635ccb2"
+  },
+  {
+    "id": "02_body_bottom",
+    "title": "本体：底面・ナット受け・バンド穴",
+    "file": "02_body_bottom.png",
+    "camera": [
+      76,
+      -76,
+      -136
+    ],
+    "target": [
+      21.2,
+      17,
+      6
+    ],
+    "span_mm": 79,
+    "group": "body",
+    "description": "四隅の六角形はM2ナットの受け。左右の長穴は装着バンド用です。底面のV4刻印も確認できます。",
+    "sha256": "487125e8fba43c72187518d70ada42e4fbc2d9593b92b37714d63588d23b3a23"
+  },
+  {
+    "id": "03_body_switch",
+    "title": "本体：スイッチ受け",
+    "file": "03_body_switch.png",
+    "camera": [
+      29,
+      4,
+      44
+    ],
+    "target": [
+      6.3,
+      34.1,
+      10
+    ],
+    "span_mm": 22,
+    "group": "body",
+    "description": "小型スライドスイッチを載せる棚、左右と手前のストッパー、操作レバー用の開口を拡大しています。",
+    "sha256": "f7d2d8e5580d0b4414bc733204958d67e10f204296a55e853f375f8d2aa71921"
+  },
+  {
+    "id": "04_body_deck_latch",
+    "title": "本体：仕切り板の留め爪",
+    "file": "04_body_deck_latch.png",
+    "camera": [
+      30,
+      -10,
+      31
+    ],
+    "target": [
+      -0.1,
+      10.75,
+      5.8
+    ],
+    "span_mm": 16,
+    "group": "body",
+    "description": "本体の左壁にある仕切り板用の爪。切り込みで細い腕を設け、先端の張り出しで仕切り板を保持します。",
+    "sha256": "c1fdcf1f7fa66fa9ff7ebf0261e8b90a8f4c856bf0c98c9872497feac9a4fd62"
+  },
+  {
+    "id": "05_body_screw_socket",
+    "title": "本体：ネジ穴の補強・ふた位置決め受け",
+    "file": "05_body_screw_socket.png",
+    "camera": [
+      73,
+      -37,
+      44
+    ],
+    "target": [
+      45,
+      -0.7,
+      13
+    ],
+    "span_mm": 17,
+    "group": "body",
+    "description": "ふたの位置決め突起を受ける円筒部分。V4では上部の壁厚を0.8 mmにし、下部とのつながりを斜面で補強しました。",
+    "sha256": "7d0f5ed05141d4946e04077ef9d319a455b6073946ffd5ddeff5a59e36d44d39"
+  },
+  {
+    "id": "06_deck_overview",
+    "title": "仕切り板：全体",
+    "file": "06_deck_overview.png",
+    "camera": [
+      69,
+      -78,
+      115
+    ],
+    "target": [
+      21.2,
+      17,
+      8.3
+    ],
+    "span_mm": 61,
+    "group": "deck",
+    "description": "前側の固定爪2か所、後側の留め爪2か所、側面ガイド、基板の支持台、右端の差し込みタブをまとめて確認できます。",
+    "sha256": "622c488c81ed13c8fe3021d25fb5a8ba73bd746dc069101ec05dbef89538bb4b"
+  },
+  {
+    "id": "07_deck_rear_clips",
+    "title": "仕切り板：基板を固定する後ろ爪",
+    "file": "07_deck_rear_clips.png",
+    "camera": [
+      41,
+      13,
+      38
+    ],
+    "target": [
+      31.7,
+      28.8,
+      9.4
+    ],
+    "span_mm": 21,
+    "group": "deck",
+    "description": "基板の後端を押さえる2つの爪と解除用の小さな出っ張り。周囲の切り込みが、爪を動かすための空間になっています。",
+    "sha256": "68b35dd000023bf312fafea610657517729252161959680adaf732fecf4d4c68"
+  },
+  {
+    "id": "08_deck_front_lips",
+    "title": "仕切り板：前側の差し込み・基板ガイド",
+    "file": "08_deck_front_lips.png",
+    "camera": [
+      51,
+      20,
+      27
+    ],
+    "target": [
+      34.5,
+      1.5,
+      9.5
+    ],
+    "span_mm": 20,
+    "group": "deck",
+    "description": "基板の前端を差し込む固定爪と、横位置を決めるガイド。斜面を付けた入口と、その下の基板を保持する段差が見えます。",
+    "sha256": "35c15780b8557ab47da9e4a524a26fecac00cca4536f940332b52c591fadc332"
+  },
+  {
+    "id": "09_deck_with_pcb",
+    "title": "仕切り板：基板を載せた状態（参考）",
+    "file": "09_deck_with_pcb.png",
+    "camera": [
+      76,
+      83,
+      100
+    ],
+    "target": [
+      22,
+      17,
+      9
+    ],
+    "span_mm": 63,
+    "group": "deck",
+    "description": "仕切り板に中継基板、XIAO、LSM6DSRを配置した参考図です。緑色が中継基板、青色がIMU。電子部品は配置確認用の簡略モデルです。",
+    "sha256": "85386a87c139a6d79e7fb81df2df2cb64919000056a6f4baa5b27a74f59726bc"
+  },
+  {
+    "id": "10_lid_underside",
+    "title": "ふた：裏面全体",
+    "file": "10_lid_underside.png",
+    "camera": [
+      73,
+      -80,
+      -126
+    ],
+    "target": [
+      21.2,
+      17,
+      14
+    ],
+    "span_mm": 77,
+    "group": "lid",
+    "description": "左右の留め爪、外周の差し込み縁、四隅の位置決め突起、仕切り板とスイッチの押さえを確認できます。",
+    "sha256": "7a73396f623d2e8cc6656ed4cd32b40d10a7ebcafd60a5423404cc08df773bf0"
+  },
+  {
+    "id": "11_lid_snap",
+    "title": "ふた：本体に軽く留まる側面の爪",
+    "file": "11_lid_snap.png",
+    "camera": [
+      24,
+      1,
+      -16
+    ],
+    "target": [
+      0,
+      23,
+      13
+    ],
+    "span_mm": 19,
+    "group": "lid",
+    "description": "ふたから下へ伸びる腕と先端の爪。本体の受けに掛かる形状です。取り外すときは本体の解除窓から内側へ押します。",
+    "sha256": "899eab2240fb253add13d796b5fd2b12468c646b9071998323763e115b9ba1d5"
+  },
+  {
+    "id": "12_lid_locator",
+    "title": "ふた：ネジ穴の位置決め・差し込み先端",
+    "file": "12_lid_locator.png",
+    "camera": [
+      69,
+      -29,
+      -17
+    ],
+    "target": [
+      45,
+      -0.9,
+      16.5
+    ],
+    "span_mm": 17,
+    "group": "lid",
+    "description": "ふたのネジ穴の裏側。先端の細い斜面で本体の受けへ案内し、差し込み部で位置をそろえます。",
+    "sha256": "ced9532d450e5bca65fa7b3e30d3263d0293707a167faebc9773160ab0f75fcf"
+  },
+  {
+    "id": "13_lid_top",
+    "title": "ふた：表面・LED窓・ネジ頭のくぼみ",
+    "file": "13_lid_top.png",
+    "camera": [
+      76,
+      -86,
+      135
+    ],
+    "target": [
+      21.2,
+      17,
+      17.5
+    ],
+    "span_mm": 77,
+    "group": "lid",
+    "description": "XIAOのLEDを見る窓、USB側の逃げ、四隅のネジ頭用くぼみ、V4刻印。ふたの表面側から見た全体像です。",
+    "sha256": "8711d5d3e7f92345181bba8f74860f614bea2f5cc3ce346360ede0aba37720d7"
+  },
+  {
+    "id": "14_deck_body_fit",
+    "title": "本体＋仕切り板：固定状態",
+    "file": "14_deck_body_fit.png",
+    "camera": [
+      75,
+      -95,
+      159
+    ],
+    "target": [
+      21.2,
+      17,
+      7
+    ],
+    "span_mm": 79,
+    "group": "body",
+    "description": "仕切り板を本体に固定した状態。右側のタブを受けに入れ、左側を爪で保持する構成です。電子部品とふたを非表示にしています。",
+    "sha256": "b6b5b4ac331a08a0e25c51e45d4383f1f54b383d7608a353dfbc8aad499c391b"
+  }
+]

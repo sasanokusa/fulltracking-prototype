@@ -1,0 +1,12 @@
+{
+  "image_count": 14,
+  "resolution_px": [
+    1800,
+    1350
+  ],
+  "visual_review": "All 14 PNGs inspected; body overview and front-lip camera adjusted for framing.",
+  "gallery_review": "Part filter, enlarged image, close and all-images reset verified in browser.",
+  "source_blend_unchanged": true,
+  "archive_crc_ok": true,
+  "gallery_server": "http://127.0.0.1:8864/"
+}

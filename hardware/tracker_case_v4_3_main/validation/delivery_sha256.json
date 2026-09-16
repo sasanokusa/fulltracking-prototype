@@ -1,0 +1,10 @@
+{
+  "README.md": "4df9aca5746673596125144ed42f69f98488582a411f0d0e749028e7659c7661",
+  "stl/TEST_ONLY_v4_3_main_latch_coupon.stl": "51f3bf2bfc5c54e0209878066a62cc37c2c9e656794cc20728436c5974d6e7d2",
+  "stl/case_lid_v4_3_main_print_face_down.stl": "729b3e41ec62cf8f93c868f808602bdbf48e5e36920019c715e12005f2386cc0",
+  "preview/02_lid_underside.png": "840f87992aff0638c77f25f749756a4af9f10f2bd2336d281160574bf8be4906",
+  "design/tracker_case_v4_3_main_lid.blend": "de1cb8fa39c61c4015917b84c010123329b047c78062f278d5c1c8e433e3a894",
+  "design/parameters.json": "95ab184631614a6c51158d12bbb06507f5ac4a8120eed8c594dcf94e2b0edf06",
+  "validation/lid_validation_report.json": "1b7d6faecdacd912180c5044f11b42d1feb998c6551f0494f22dc61731a3234c",
+  "validation/main_change_scope.json": "306690bf9d52a2f29b380c211446755cdf8f5753e720be1e70a72611027eb7db"
+}

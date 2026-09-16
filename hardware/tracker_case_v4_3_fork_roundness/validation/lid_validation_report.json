@@ -1,0 +1,206 @@
+{
+  "failures": [],
+  "stl": {
+    "TEST_ONLY_FORK_corner_body.stl": {
+      "watertight": true,
+      "consistent_winding": true,
+      "connected_solids": 1,
+      "size_mm": [
+        8.45,
+        8.25,
+        17.5
+      ],
+      "volume_mm3": 601.839
+    },
+    "TEST_ONLY_FORK_corner_lid.stl": {
+      "watertight": true,
+      "consistent_winding": true,
+      "connected_solids": 1,
+      "size_mm": [
+        7.9493,
+        7.9493,
+        3.6
+      ],
+      "volume_mm3": 94.761
+    },
+    "TEST_ONLY_v4_3_fork_roundness_latch_coupon.stl": {
+      "watertight": true,
+      "consistent_winding": true,
+      "connected_solids": 1,
+      "size_mm": [
+        6.35,
+        23.7,
+        6.85
+      ],
+      "volume_mm3": 291.012
+    },
+    "case_body_v4_3_FORK_roundness.stl": {
+      "watertight": true,
+      "consistent_winding": true,
+      "connected_solids": 1,
+      "size_mm": [
+        58.0,
+        45.0,
+        17.5
+      ],
+      "volume_mm3": 8820.26
+    },
+    "case_lid_v4_3_fork_roundness_print_face_down.stl": {
+      "watertight": true,
+      "consistent_winding": true,
+      "connected_solids": 1,
+      "size_mm": [
+        56.9986,
+        44.3986,
+        6.85
+      ],
+      "volume_mm3": 4265.554
+    }
+  },
+  "collisions_mm3": {},
+  "release": {
+    "unreleased_lift_contacts_mm3": {
+      "0.15": [
+        0.0,
+        0.0
+      ],
+      "0.25": [
+        0.003,
+        0.003
+      ],
+      "0.35": [
+        0.027,
+        0.026999
+      ],
+      "0.5": [
+        0.107999,
+        0.107998
+      ]
+    },
+    "inward_latch_travel_mm": 0.65,
+    "lift_range_mm": [
+      0,
+      7
+    ],
+    "lift_step_mm": 0.25,
+    "path_collisions": [],
+    "inner_roof_stop_contacts_mm3": {
+      "0.65": [
+        0.0,
+        0.0
+      ],
+      "1.05": [
+        0.111765,
+        0.111765
+      ]
+    },
+    "method": "Prescribed small-deflection cantilever envelope; not structural FEA or force measurement."
+  },
+  "layer_sections": {
+    "TEST_ONLY_FORK_corner_body.stl @ 0.08 mm": {
+      "layers_sampled": 219,
+      "floating_islands": [],
+      "overhang_sections_beyond_45deg": [
+        {
+          "z": 3.16,
+          "area": 8.63667
+        }
+      ],
+      "overhangs_outside_m2_recess_shoulder": []
+    },
+    "TEST_ONLY_FORK_corner_body.stl @ 0.2 mm": {
+      "layers_sampled": 87,
+      "floating_islands": [],
+      "overhang_sections_beyond_45deg": [
+        {
+          "z": 3.3,
+          "area": 6.94896
+        }
+      ],
+      "overhangs_outside_m2_recess_shoulder": []
+    },
+    "TEST_ONLY_FORK_corner_lid.stl @ 0.08 mm": {
+      "layers_sampled": 45,
+      "floating_islands": [],
+      "overhang_sections_beyond_45deg": [
+        {
+          "z": 2.04,
+          "area": 10.88256
+        }
+      ],
+      "overhangs_outside_m2_recess_shoulder": []
+    },
+    "TEST_ONLY_FORK_corner_lid.stl @ 0.2 mm": {
+      "layers_sampled": 18,
+      "floating_islands": [],
+      "overhang_sections_beyond_45deg": [
+        {
+          "z": 2.1,
+          "area": 9.10906
+        }
+      ],
+      "overhangs_outside_m2_recess_shoulder": []
+    },
+    "TEST_ONLY_v4_3_fork_roundness_latch_coupon.stl @ 0.08 mm": {
+      "layers_sampled": 86,
+      "floating_islands": [],
+      "overhang_sections_beyond_45deg": [],
+      "overhangs_outside_m2_recess_shoulder": []
+    },
+    "TEST_ONLY_v4_3_fork_roundness_latch_coupon.stl @ 0.2 mm": {
+      "layers_sampled": 34,
+      "floating_islands": [],
+      "overhang_sections_beyond_45deg": [],
+      "overhangs_outside_m2_recess_shoulder": []
+    },
+    "case_lid_v4_3_fork_roundness_print_face_down.stl @ 0.08 mm": {
+      "layers_sampled": 86,
+      "floating_islands": [],
+      "overhang_sections_beyond_45deg": [
+        {
+          "z": 2.04,
+          "area": 43.53021
+        }
+      ],
+      "overhangs_outside_m2_recess_shoulder": []
+    },
+    "case_lid_v4_3_fork_roundness_print_face_down.stl @ 0.2 mm": {
+      "layers_sampled": 34,
+      "floating_islands": [],
+      "overhang_sections_beyond_45deg": [
+        {
+          "z": 2.1,
+          "area": 36.43622
+        }
+      ],
+      "overhangs_outside_m2_recess_shoulder": []
+    }
+  },
+  "original_files_unchanged": true,
+  "unchanged_mesh_count": 120,
+  "nominal_pairs_checked": 119,
+  "xy_area_outside_original_lid_mm2": 2.7028084659264096e-07,
+  "intentional_locator_changes_vs_V4_mm3": [
+    42.177919284075976,
+    42.17791534637589,
+    42.177922357665636,
+    42.17791885739424
+  ],
+  "fork_scope": {
+    "body_change_outside_fastener_corners_mm3": 1.8330381656994632e-09,
+    "lid_change_outside_fastener_corners_and_mark_mm3": 0.0,
+    "paired_body_required": true
+  },
+  "fastener_geometry": {
+    "through_AF_mm": 2.8,
+    "head_AF_mm": 4.8,
+    "male_locator_AF_mm": 5.0,
+    "female_locator_AF_mm": 5.8,
+    "flat_clearance_mm": 0.4,
+    "head_seat_z_mm": 17.5,
+    "nut_pocket_top_z_mm": 3.15,
+    "hardware_shift_z_mm": 1.2,
+    "hardware": "Existing M2x16; both screw and nut shifted up1.2mm"
+  },
+  "scope": "Nominal geometry and layer sections only. No slicer toolpaths, extrusion quality, anisotropic material model, fatigue or physical fit testing."
+}

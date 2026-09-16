@@ -1,0 +1,137 @@
+"""Independent geometric, release-envelope and layer-support checks.
+
+This does not model PETG material, toolpaths, bonding, fatigue or print accuracy.
+"""
+from pathlib import Path
+import json,hashlib,math,warnings
+import numpy as np,trimesh,manifold3d as md
+warnings.filterwarnings('ignore',category=RuntimeWarning,module='trimesh')
+ROOT=Path(__file__).resolve().parent
+OLD=ROOT.parent/'tracker_case_v4'
+report={'failures':[],'stl':{},'collisions_mm3':{},'release':{},'layer_sections':{}}
+def require(ok,msg):
+    if not ok:report['failures'].append(msg)
+raw=json.loads((ROOT/'validation/assembly_meshes.json').read_text())
+old_raw=json.loads((OLD/'validation/assembly_meshes.json').read_text())
+mesh={k:trimesh.Trimesh(vertices=v['vertices'],faces=v['faces'],process=True) for k,v in raw.items()}
+def intersects(a,b):
+    if np.any(np.minimum(a.bounds[1],b.bounds[1])-np.maximum(a.bounds[0],b.bounds[0])<=1e-6):return 0.0
+    return abs(float(trimesh.boolean.intersection([a,b],engine='manifold').volume))
+def manifold(m):
+    return md.Manifold(md.Mesh(vert_properties=np.asarray(m.vertices,dtype=np.float32),tri_verts=np.asarray(m.faces,dtype=np.uint32)))
+hashes=json.loads((ROOT/'validation/original_v4_sha256.json').read_text())
+for p,h in hashes.items():require(hashlib.sha256(Path(p).read_bytes()).hexdigest()==h,'Changed original file: '+p)
+unchanged=[]
+for k,v in raw.items():
+    if k in old_raw:
+        ok=v['vertices']==old_raw[k]['vertices'] and v['faces']==old_raw[k]['faces']
+        require(ok,'Changed original reference mesh: '+k)
+        if ok:unchanged.append(k)
+report['original_files_unchanged']=not any(s.startswith('Changed original file:') for s in report['failures'])
+report['unchanged_mesh_count']=len(unchanged)
+
+for p in sorted((ROOT/'stl').glob('*.stl')):
+    m=trimesh.load_mesh(p)
+    row={'watertight':bool(m.is_watertight),'consistent_winding':bool(m.is_winding_consistent),
+         'connected_solids':len(m.split(only_watertight=False)),
+         'size_mm':np.round(m.extents,4).tolist(),'volume_mm3':round(float(m.volume),3)}
+    report['stl'][p.name]=row
+    require(row['watertight'] and row['consistent_winding'] and row['connected_solids']==1 and m.volume>0,'Bad STL: '+p.name)
+    mf=manifold(m)
+    for h in (.08,.2):
+        prev=None;floating=[];overhang=[];layers=0
+        for z in np.arange(h/2,m.bounds[1,2],h):
+            cur=mf.slice(float(z));layers+=1
+            if prev is not None:
+                for island in cur.decompose():
+                    if island.area()>.01 and (island ^ prev).area()<1e-5:
+                        floating.append({'z':round(float(z),4),'area':round(island.area(),5)})
+                # 45-degree growth plus 0.03 mm numerical allowance.
+                excess=(cur-prev.offset(h+.03)).area()
+                if excess>.05:overhang.append({'z':round(float(z),4),'area':round(excess,5)})
+            prev=cur
+        # The original M2 recess shoulder is a short radial bridge, below 1 mm.
+        other=[x for x in overhang if abs(x['z']-3.2)>h*1.1]
+        row={'layers_sampled':layers,'floating_islands':floating,
+             'overhang_sections_beyond_45deg':overhang,
+             'overhangs_outside_m2_recess_shoulder':other}
+        report['layer_sections'][p.name+' @ '+str(h)+' mm']=row
+        require(not floating,'Floating print island: '+p.name+' @ '+str(h))
+        require(not other,'Unexpected unsupported expansion: '+p.name+' @ '+str(h))
+print('Topology, preservation and layer-section checks complete.',flush=True)
+
+lid=mesh['Case_lid_V4_1'];body=mesh['Case_body'];base=mesh['CHECK_LID_RIGID_BASE']
+refs=[k for k in mesh if k in ('Case_body','Insulating_deck') or k.startswith(('REF_','CHECK_USB'))]
+for k in refs:
+    vol=intersects(lid,mesh[k])
+    if vol>1e-3:report['collisions_mm3'][k]=round(vol,5)
+require(not report['collisions_mm3'],'Assembled interference')
+report['nominal_pairs_checked']=len(refs)
+
+# Check the four lower cylindrical locators and M2 head seats against V4.
+original=trimesh.Trimesh(vertices=old_raw['Case_lid']['vertices'],faces=old_raw['Case_lid']['faces'],process=True)
+locator_differences=[]
+for x,y in [(-3.7,-.9),(46,-.9),(-3.7,36.2),(46,36.2)]:
+    region=trimesh.creation.cylinder(radius=3.0,height=2.5,sections=64)
+    region.apply_translation((x,y,16.0))
+    a=trimesh.boolean.intersection([original,region],engine='manifold')
+    b=trimesh.boolean.intersection([lid,region],engine='manifold')
+    delta=(manifold(a)-manifold(b)).volume()+(manifold(b)-manifold(a)).volume()
+    locator_differences.append(float(delta))
+require(max(locator_differences)<1e-3,'Locator or screw seat changed')
+report['locator_symmetric_difference_mm3']=locator_differences
+
+def bent_arm(side,travel):
+    m=mesh['CHECK_LID_SPRING_'+side.upper()].copy()
+    y=m.vertices[:,1]
+    t=np.clip((y-8)/15,0,1)
+    shape=t*t*(3-t)/2
+    shape=np.where(y>23,1+1.5*(y-23)/15,shape)
+    m.vertices[:,0]+=(1 if side=='right' else -1)*travel*shape
+    return m
+
+retention={}
+for dz in (.15,.25,.35,.5):
+    volumes=[]
+    for side in ('left','right'):
+        m=bent_arm(side,0);m.apply_translation((0,0,dz));volumes.append(intersects(m,body))
+    retention[str(dz)]=[round(v,6) for v in volumes]
+require(all(v>1e-3 for v in retention['0.5']),'Hooks do not retain against upward motion')
+report['release']['unreleased_lift_contacts_mm3']=retention
+
+release_collisions=[]
+for side in ('left','right'):
+    moving=bent_arm(side,.55)
+    for dz in np.arange(0,7.01,.25):
+        m=moving.copy();m.apply_translation((0,0,dz))
+        v=intersects(m,body)
+        if v>1e-3:release_collisions.append({'side':side,'lift':float(dz),'volume':v})
+for dz in np.arange(0,7.01,.25):
+    m=base.copy();m.apply_translation((0,0,dz))
+    for k in refs:
+        if k.startswith('REF_M2'):continue # screws are removed before opening
+        v=intersects(m,mesh[k])
+        if v>1e-3:release_collisions.append({'part':k,'lift':float(dz),'volume':v})
+require(not release_collisions,'Released lid path collides')
+report['release']['outward_latch_travel_mm']=.55
+report['release']['lift_range_mm']=[0,7]
+report['release']['lift_step_mm']=.25
+report['release']['path_collisions']=release_collisions
+
+# Only the free arm is tested against the fixed guard: root overlap is intentional.
+region=trimesh.creation.box(extents=[80,30,40]);region.apply_translation((21,24,15)) # y>=9
+stop={}
+for travel in (.55,.8):
+    vals=[]
+    for side in ('left','right'):
+        free=trimesh.boolean.intersection([bent_arm(side,travel),region],engine='manifold')
+        vals.append(intersects(free,base))
+    stop[str(travel)]=[round(v,6) for v in vals]
+require(max(stop['0.55'])<1e-3,'Guard prevents normal release travel')
+require(min(stop['0.8'])>1e-3,'Guard fails to limit over-travel')
+report['release']['guard_contacts_mm3']=stop
+report['release']['method']='Prescribed small-deflection cantilever envelope; not structural FEA or force measurement.'
+report['scope']='Nominal geometry and layer sections only. No slicer toolpaths, extrusion quality, anisotropic material model, fatigue or physical fit testing.'
+(ROOT/'validation/lid_validation_report.json').write_text(json.dumps(report,indent=2)+'\n')
+print(json.dumps(report,indent=2),flush=True)
+raise SystemExit(bool(report['failures']))

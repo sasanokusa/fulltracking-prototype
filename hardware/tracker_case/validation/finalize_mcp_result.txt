@@ -1,0 +1,2 @@
+Code executed successfully: Info: Saved as "tracker_case_compact_r2.blend"
+{"blender": "5.2.1 LTS", "revision": "Compact R2", "connection": "Blender MCP / local background adapter", "parts": ["Case_body", "Insulating_deck", "Case_lid", "IMU_support_spacer"], "stl": ["case_body.stl", "case_lid_print_upside_down.stl", "coupon_pcb_030.stl", "coupon_switch_m2.stl", "imu_support_spacer.stl", "insulating_deck.stl"]}

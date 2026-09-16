@@ -1,0 +1,39 @@
+# Local operating-system and editor state
+.DS_Store
+._*
+*.swp
+*.swo
+*~
+
+# Secrets and machine-specific credentials
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.p12
+
+# Tool downloads, dependencies and caches (not project sources)
+/tmp/tooling/
+/tmp/tracker_case_r1_intermediate/ck_js.html
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.cache/
+
+# Blender/KiCad automatic backups and session state
+*.blend[0-9]*
+*.kicad_prl
+*.lck
+*-backups/
+
+# Transient execution logs and control files; keep validation JSON/reports
+*.log
+**/validation/stop_background
+
+# The existing Sites repository remains local; its ordinary source files
+# are also tracked by this repository. Never include nested Git metadata.
+**/.git/

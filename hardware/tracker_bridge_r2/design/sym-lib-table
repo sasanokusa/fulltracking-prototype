@@ -1,0 +1,1 @@
+(sym_lib_table (lib (name "TrackerBridge")(type "KiCad")(uri "${KIPRJMOD}/TrackerBridge.kicad_sym")(options "")(descr "Passive module connectors")))

@@ -1,0 +1,141 @@
+{
+  "stl": {
+    "case_body_v4.stl": {
+      "watertight": true,
+      "consistent_winding": true,
+      "connected_bodies": 1,
+      "volume_mm3": 8900.439,
+      "size_mm": [
+        58.0,
+        45.0,
+        17.5
+      ]
+    },
+    "case_lid_v4_print_upside_down.stl": {
+      "watertight": true,
+      "consistent_winding": true,
+      "connected_bodies": 1,
+      "volume_mm3": 3121.815,
+      "size_mm": [
+        57.6,
+        45.0,
+        11.5
+      ]
+    },
+    "coupon_battery_40mm.stl": {
+      "watertight": true,
+      "consistent_winding": true,
+      "connected_bodies": 1,
+      "volume_mm3": 1600.628,
+      "size_mm": [
+        28.45,
+        42.4,
+        3.5
+      ]
+    },
+    "coupon_deck_lock_body.stl": {
+      "watertight": true,
+      "consistent_winding": true,
+      "connected_bodies": 1,
+      "volume_mm3": 138.736,
+      "size_mm": [
+        6.0,
+        6.7,
+        9.2
+      ]
+    },
+    "coupon_deck_lock_plate.stl": {
+      "watertight": true,
+      "consistent_winding": true,
+      "connected_bodies": 1,
+      "volume_mm3": 18.76,
+      "size_mm": [
+        3.05,
+        6.1,
+        2.5
+      ]
+    },
+    "coupon_lid_lock_body.stl": {
+      "watertight": true,
+      "consistent_winding": true,
+      "connected_bodies": 1,
+      "volume_mm3": 126.058,
+      "size_mm": [
+        5.15,
+        7.2,
+        10.5
+      ]
+    },
+    "coupon_lid_lock_top_upside_down.stl": {
+      "watertight": true,
+      "consistent_winding": true,
+      "connected_bodies": 1,
+      "volume_mm3": 74.584,
+      "size_mm": [
+        5.15,
+        6.6,
+        9.3
+      ]
+    },
+    "coupon_pcb_020.stl": {
+      "watertight": true,
+      "consistent_winding": true,
+      "connected_bodies": 1,
+      "volume_mm3": 1425.648,
+      "size_mm": [
+        43.6,
+        32.6,
+        2.8
+      ]
+    },
+    "coupon_pcb_rear_lock_v4.stl": {
+      "watertight": true,
+      "consistent_winding": true,
+      "connected_bodies": 1,
+      "volume_mm3": 65.305,
+      "size_mm": [
+        8.1,
+        4.8,
+        5.25
+      ]
+    },
+    "coupon_pcb_tab_1p6.stl": {
+      "watertight": true,
+      "consistent_winding": true,
+      "connected_bodies": 1,
+      "volume_mm3": 15.6,
+      "size_mm": [
+        3.9,
+        2.5,
+        1.6
+      ]
+    },
+    "coupon_switch_m2.stl": {
+      "watertight": true,
+      "consistent_winding": true,
+      "connected_bodies": 1,
+      "volume_mm3": 4347.468,
+      "size_mm": [
+        45.0,
+        21.0,
+        5.0
+      ]
+    },
+    "insulating_deck_v4.stl": {
+      "watertight": true,
+      "consistent_winding": true,
+      "connected_bodies": 1,
+      "volume_mm3": 1451.913,
+      "size_mm": [
+        43.05,
+        39.4,
+        5.25
+      ]
+    }
+  },
+  "interference_mm3": {},
+  "failures": [],
+  "assembly_pairs_considered": 373,
+  "boolean_intersections_checked": 323,
+  "scope": "Nominal rigid envelopes; excludes flexible wire routing, manufacturing variation, strength and RF performance."
+}
